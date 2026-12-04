@@ -1,0 +1,50 @@
+{
+ "[[979,45,9]]": {
+  "support_columns_0based": [
+   20,
+   37,
+   153,
+   169,
+   211,
+   226,
+   507,
+   607,
+   620
+  ],
+  "weight": 9,
+  "logical_rows_flipped": [
+   2,
+   8,
+   15,
+   24,
+   25,
+   30,
+   37
+  ],
+  "origin": "affine 4-flat of F_2^10 containing 7 punctures; its other 9 points"
+ },
+ "[[1008,16,11]]": {
+  "support_columns_0based": [
+   9,
+   27,
+   98,
+   112,
+   317,
+   335,
+   680,
+   705,
+   883,
+   985,
+   1003
+  ],
+  "weight": 11,
+  "logical_rows_flipped": [
+   6,
+   10,
+   12,
+   14,
+   15
+  ],
+  "origin": "affine 4-flat of F_2^10 containing 5 punctures; its other 11 points"
+ }
+}
