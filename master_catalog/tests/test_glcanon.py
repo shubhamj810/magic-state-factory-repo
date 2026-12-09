@@ -407,7 +407,9 @@ class DecisionAgreesWithTheLiteralDefinition(unittest.TestCase):
             started = time.time()
             self.assertIs(GC.gl_isomorphic(k, gate, moved), True,
                           f"[[{row['n']},{k}]] in another labelling")
-            self.assertLess(time.time() - started, 30.0)
+            # The slowest row takes about 31 s on Zaratan's EPYC 7763 nodes, so
+            # 30 s was too tight. The bound catches a runaway search.
+            self.assertLess(time.time() - started, 60.0)
 
     def test_above_the_label_cap_an_unsettled_pair_is_none_at_once(self):
         """No 2^k enumeration: a CNOT-frame copy of a wide gate is not proved
