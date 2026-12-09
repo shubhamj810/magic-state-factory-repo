@@ -33,7 +33,7 @@ CATALOGUE = HERE.parent
 REPO = CATALOGUE.parents[0]
 sys.path.insert(0, str(CATALOGUE))
 sys.path.insert(0, str(REPO))
-sys.path.insert(0, str(REPO / "classification" / "legacy" / "exhaustive_n38"))
+sys.path.insert(0, str(REPO / "sources" / "classification" / "legacy" / "exhaustive_n38"))
 
 from dedup import sk_canonical                                # noqa: E402
 import skcanon as SK                                          # noqa: E402
@@ -47,34 +47,34 @@ MASTER = CATALOGUE / "master_catalog.json"
 #: still in this repository: the exhaustive n <= 38 stage and rank-7 census of
 #: the length-54 classification, and the symmetry-SAT search.
 CATALOGUE_FILES = {
-    "exhaustive n<=38": REPO / "classification" / "legacy" / "exhaustive_n38" / "catalog" / "classification_n38.json",
-    "census r<=7": REPO / "classification" / "legacy" / "rank7_census" / "catalog" / "census_r7.json",
-    "symmetry-SAT search": REPO / "symmetry_sat_search" / "catalog" / "factories.json",
+    "exhaustive n<=38": REPO / "sources" / "classification" / "legacy" / "exhaustive_n38" / "catalog" / "classification_n38.json",
+    "census r<=7": REPO / "sources" / "classification" / "legacy" / "rank7_census" / "catalog" / "census_r7.json",
+    "symmetry-SAT search": REPO / "sources" / "symmetry_sat_search" / "catalog" / "factories.json",
 }
 #: The length-54 classification's Pareto frontier, copied in unchanged.
-FRONTIER = REPO / "classification" / "length54" / "pareto_frontier.json"
+FRONTIER = REPO / "sources" / "classification" / "length54" / "pareto_frontier.json"
 PARETO = "exhaustive classification n<=54 (Pareto point)"
 SAT = "symmetry-SAT search"
 #: Where a source that names a file in this repository points.  Every other
 #: ``file`` a source carries is inert provenance -- history, not a path -- and
 #: nothing here opens one.
-LOCAL_SOURCE_DIRS = ("classification/", "symmetry_sat_search/",
-                     "borrowed_identities/", "transversal_t_codes/")
+LOCAL_SOURCE_DIRS = ("sources/classification/", "sources/symmetry_sat_search/",
+                     "sources/borrowed_identities/", "sources/transversal_t_codes/")
 #: The Borrowed Identities circuits (Singh, Gidney and Jones), rebuilt from the
-#: upstream catalogue by `borrowed_identities/export_circuits.py`.
-BORROWED_CIRCUITS = REPO / "borrowed_identities" / "circuits" / "circuits_l3.json"
+#: upstream catalogue by `sources/borrowed_identities/export_circuits.py`.
+BORROWED_CIRCUITS = REPO / "sources" / "borrowed_identities" / "circuits" / "circuits_l3.json"
 #: the circuit files of the Borrowed Identities imports: cae4982, the
 #: October 2026 unified search and its larger run
 BORROWED_FILES = (BORROWED_CIRCUITS,
-                  REPO / "borrowed_identities" / "circuits" / "unified_l3.json",
-                  REPO / "borrowed_identities" / "circuits" / "large_unified_l3.json",
-                  REPO / "borrowed_identities" / "circuits" / "large_unified_l3_d3.json")
+                  REPO / "sources" / "borrowed_identities" / "circuits" / "unified_l3.json",
+                  REPO / "sources" / "borrowed_identities" / "circuits" / "large_unified_l3.json",
+                  REPO / "sources" / "borrowed_identities" / "circuits" / "large_unified_l3_d3.json")
 BORROWED = ("borrowed-identity search: two-group",
             "borrowed-identity search: symmetry-free",
             "borrowed-identity search: SAT recovery",
             "borrowed-identity search: Clifford padding")
 #: The codes of Jain and Albert (arXiv:2408.12752) and of A. Gong (her note in
-#: github.com/gongaa/RM127), rebuilt by `transversal_t_codes/build_codes.py`,
+#: github.com/gongaa/RM127), rebuilt by `sources/transversal_t_codes/build_codes.py`,
 #: and the codes it builds by doubling hers with theirs: literature and its
 #: direct combination, not an AI search.  Since 2026-11-07 also Berardini et
 #: al.'s Theorem 12 applied to Gong's [[559,1,15]] (737.1.17.a), tagged the
@@ -94,10 +94,10 @@ LITERATURE = ("Gong et al.: F8 codes concatenated with 8T->CCZ",
               "Vuillot-Breuckmann pin codes",
               "Berardini et al. doubling")
 #: The classification stages this repository ran itself -- every catalogue under
-#: ``classification/`` but the copied length-54 frontier: a source from one of
+#: ``sources/classification/`` but the copied length-54 frontier: a source from one of
 #: them makes a class ``pre-existing``.
-EARLY_STAGES = "classification/"
-FRONTIER_DIR = "classification/length54/"
+EARLY_STAGES = "sources/classification/"
+FRONTIER_DIR = "sources/classification/length54/"
 #: The regime `community_contributions/check_submission.py` merges under.
 COMMUNITY = "community contribution"
 #: Regimes that are not an AI search: the classification, the SAT search, the
@@ -521,7 +521,7 @@ class TestMasterCatalogue(unittest.TestCase):
 
     # -------------------------------------------------------------- metrics
     def test_metrics_match_the_recomputation_where_they_exist(self):
-        # `factorylib.metrics` memoises to a file inside `factorylib/`, and a
+        # `factorylib.metrics` memoises to a file inside `tools/factorylib/`, and a
         # test that writes outside the directory it is testing is a test with a
         # side effect.  Point the cache at the copy this catalogue ships, which
         # already holds every gate here, so the check is a lookup and nothing

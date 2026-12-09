@@ -69,6 +69,6 @@ unproven optimum is not.
 [`test_sk_agreement.py`](test_sk_agreement.py) pins the four independent `S_k`
 canonicalisers against each other. The three that name published rows must agree
 representative for representative; all four must induce the same partition into
-classes. `factorylib/parent.py` orders monomials degree-major and so picks a
+classes. `tools/factorylib/parent.py` orders monomials degree-major and so picks a
 different representative of the same orbit — a documented difference, asserted
 here so that unifying them has to be a decision rather than an accident.

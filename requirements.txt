@@ -18,6 +18,6 @@ pandas==2.2.3
 ortools==9.11.4210
 matplotlib==3.8.4
 
-# Optional alternative backends for symmetry_sat_search/sat_search.py:
+# Optional alternative backends for sources/symmetry_sat_search/sat_search.py:
 # python-sat>=1.8.dev0
 # pycryptosat>=5.11

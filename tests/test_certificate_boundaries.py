@@ -42,7 +42,7 @@ def _module(directory: str, name: str):
 
     Qualifying the name is not enough on its own, because those sibling imports
     are NOT qualified.  `master_catalog/merge_results.py` says
-    `import verify_catalog`, and `symmetry_sat_search/rebuild_from_groups.py`
+    `import verify_catalog`, and `sources/symmetry_sat_search/rebuild_from_groups.py`
     says `from verify_catalog import ...` -- two different files, one bare
     name, and whichever ran first left its answer in `sys.modules` for the
     other to find.  So each call also EVICTS the bare-named modules that were
@@ -84,8 +84,8 @@ class TestCensusCertificate(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        rank7 = _module("classification/legacy/rank7_census", "rank7")
-        cls.build_catalog = _module("classification/legacy/rank7_census", "build_catalog")
+        rank7 = _module("sources/classification/legacy/rank7_census", "rank7")
+        cls.build_catalog = _module("sources/classification/legacy/rank7_census", "build_catalog")
         cls.window = rank7.WINDOW_NMAX
         cls.count_parents = staticmethod(rank7.count_parents)
         with tempfile.TemporaryDirectory() as tmp:
@@ -193,10 +193,10 @@ class TestExhaustiveInputPasses(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.build_catalog = _module("classification/legacy/exhaustive_n38", "build_catalog")
+        cls.build_catalog = _module("sources/classification/legacy/exhaustive_n38", "build_catalog")
         files = sorted(p for p in cls.build_catalog.RESULTS.glob("*.json")
                        if "certificate" not in p.name)
-        assert files, "no result passes in classification/legacy/exhaustive_n38/results"
+        assert files, "no result passes in sources/classification/legacy/exhaustive_n38/results"
         # `factories` is emptied rather than carried: validate_inputs never reads
         # the rows (build_catalog re-derives each one later), and deep-copying
         # tens of thousands of them once per mutation would dominate the runtime.
@@ -558,9 +558,9 @@ class TestSymmetryGroupFile(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.rebuild = _module("symmetry_sat_search", "rebuild_from_groups")
-        groups_path = ROOT / "symmetry_sat_search" / "catalog" / "symmetry_groups.json"
-        catalog_path = ROOT / "symmetry_sat_search" / "catalog" / "factories.json"
+        cls.rebuild = _module("sources/symmetry_sat_search", "rebuild_from_groups")
+        groups_path = ROOT / "sources" / "symmetry_sat_search" / "catalog" / "symmetry_groups.json"
+        catalog_path = ROOT / "sources" / "symmetry_sat_search" / "catalog" / "factories.json"
         if not groups_path.exists():
             raise unittest.SkipTest("run symmetry_groups.py first")
         groups = json.loads(groups_path.read_text(encoding="utf-8"))
@@ -646,7 +646,7 @@ class TestShardCoverage(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.rowspace = _module("classification/legacy/exhaustive_n38", "classify_rowspace")
+        cls.rowspace = _module("sources/classification/legacy/exhaustive_n38", "classify_rowspace")
         tasks = cls.rowspace.manifest_tasks(sorted(cls.rowspace.ROWSPACE_NS), 8)
         cls.tasks = tasks
         cls.baseline = {
@@ -720,7 +720,7 @@ class TestSearchCatalogueRow(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.builder = _module("symmetry_sat_search", "build_catalog")
+        cls.builder = _module("sources/symmetry_sat_search", "build_catalog")
         payload = json.loads(cls.builder.SOURCE.read_text(encoding="utf-8"))
         rows = payload["factories"]
         # Three outputs and a degree-3 monomial keep every check live; smallest

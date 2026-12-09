@@ -28,7 +28,7 @@ HERE = Path(__file__).resolve().parent
 CATALOGUE = HERE.parent
 REPO = CATALOGUE.parent
 sys.path.insert(0, str(CATALOGUE))
-sys.path.insert(0, str(REPO))
+sys.path.insert(0, str(REPO / "tools"))
 
 import faultcore as FC                                          # noqa: E402
 import verify_catalog as B                                      # noqa: E402

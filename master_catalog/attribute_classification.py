@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Credit a classification catalogue on the master rows it certifies.
 
-    python attribute_classification.py classification/legacy/rank7_census/catalog/sk_classes_r7.json \\
+    python attribute_classification.py sources/classification/legacy/rank7_census/catalog/sk_classes_r7.json \\
         --regime "exhaustive classification n<=54" [--dry-run]
 
 WHY THIS EXISTS
@@ -12,7 +12,7 @@ that is a class the catalogue already holds, with a circuit no better, is a
 the right rule for search corpora, where re-merging a file must be a no-op.
 
 A CLASSIFICATION is a different kind of statement.  When a complete S_k table
-in ``classification/`` -- a stage of the exhaustive length-54 classification --
+in ``sources/classification/`` -- a stage of the exhaustive length-54 classification --
 says a class exists, that is a stronger claim than any search makes about the
 class, whether or not the classification's witness circuit is the one the
 catalogue chooses to keep.  The header promises that ``regimes`` "tells you the

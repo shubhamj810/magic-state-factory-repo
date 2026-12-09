@@ -3,10 +3,10 @@
 `S_k` -- the gate up to a permutation of the output qubits -- is the dedup key
 every catalogue here is built on, and it is implemented four times:
 
-    classification/legacy/exhaustive_n38/dedup.py      the catalogue key
-    classification/legacy/rank7_census/build_catalog.py
-    symmetry_sat_search/verify_catalog.py
-    factorylib/parent.py                        the shared parent model
+    sources/classification/legacy/exhaustive_n38/dedup.py      the catalogue key
+    sources/classification/legacy/rank7_census/build_catalog.py
+    sources/symmetry_sat_search/verify_catalog.py
+    tools/factorylib/parent.py                        the shared parent model
 
 That repetition is deliberate -- each directory verifies its own rows without
 depending on another's code -- but nothing asserted the four agreed, which is
@@ -54,20 +54,20 @@ def _load(relative: str, alias: str):
     return module
 
 
-DEDUP = _load("classification/legacy/exhaustive_n38/dedup.py", "sk_dedup")
-CENSUS = _load("classification/legacy/rank7_census/build_catalog.py", "sk_census")
-SEARCH = _load("symmetry_sat_search/verify_catalog.py", "sk_search")
+DEDUP = _load("sources/classification/legacy/exhaustive_n38/dedup.py", "sk_dedup")
+CENSUS = _load("sources/classification/legacy/rank7_census/build_catalog.py", "sk_census")
+SEARCH = _load("sources/symmetry_sat_search/verify_catalog.py", "sk_search")
 from factorylib.parent import sk_canonical as parent_sk          # noqa: E402
 
 #: The three whose output is published as a gate string.
 CATALOGUE = (("exhaustive_n38/dedup", DEDUP.sk_canonical),
              ("rank7_census/build_catalog", CENSUS.sk_canonical),
-             ("symmetry_sat_search/verify_catalog", SEARCH.sk_canonical))
+             ("sources/symmetry_sat_search/verify_catalog", SEARCH.sk_canonical))
 
 #: Catalogue files whose stored gates are also fed through every implementation.
 SOURCES = (
-    "classification/legacy/exhaustive_n38/catalog/classification_n38.json",
-    "classification/legacy/rank7_census/catalog/census_r7.json",
+    "sources/classification/legacy/exhaustive_n38/catalog/classification_n38.json",
+    "sources/classification/legacy/rank7_census/catalog/census_r7.json",
     "master_catalog/master_catalog.json",
 )
 

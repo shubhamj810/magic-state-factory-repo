@@ -24,7 +24,7 @@
    "q": 1,
    "d": 3,
    "gate": "T0",
-   "notes": "the same matrix as protocol 0 of classification/length54/pareto_frontier.json"
+   "notes": "the same matrix as protocol 0 of sources/classification/length54/pareto_frontier.json"
   }
  ]
 }

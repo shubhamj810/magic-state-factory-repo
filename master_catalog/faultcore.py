@@ -13,7 +13,7 @@ algorithms, and it is deliberately a SEPARATE implementation: the small-circuit
 routines stay where they are, and `tests/test_faultcore.py` pins the two against
 each other on every circuit both can run.
 
-WHAT A FACTORY IS (theory/01_factories_and_distance.md)
+WHAT A FACTORY IS (docs/theory/01_factories_and_distance.md)
 ------------------------------------------------------
 ``N = k + r`` wires; outputs ``0..k-1``, postselected checks ``k..N-1``.  A
 circuit is a list of *columns*, each the qubit support of one ``pi/4`` parity

@@ -23,13 +23,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SUITES = (
-    ("legacy: exhaustive n<=38", ROOT / "classification" / "legacy" / "exhaustive_n38"),
-    ("legacy: rank r<=7", ROOT / "classification" / "legacy" / "rank7_census"),
-    ("parent check", ROOT / "parent_first"),
-    ("symmetry and SAT", ROOT / "symmetry_sat_search"),
+    ("legacy: exhaustive n<=38", ROOT / "sources" / "classification" / "legacy" / "exhaustive_n38"),
+    ("legacy: rank r<=7", ROOT / "sources" / "classification" / "legacy" / "rank7_census"),
+    ("parent check", ROOT / "tools" / "parent_first"),
+    ("symmetry and SAT", ROOT / "sources" / "symmetry_sat_search"),
     ("master catalogue", ROOT / "master_catalog"),
-    ("borrowed identities", ROOT / "borrowed_identities"),
-    ("transversal-T codes", ROOT / "transversal_t_codes"),
+    ("borrowed identities", ROOT / "sources" / "borrowed_identities"),
+    ("transversal-T codes", ROOT / "sources" / "transversal_t_codes"),
     ("community contributions", ROOT / "community_contributions"),
     ("website build", ROOT / "website"),
     ("acceptance boundaries", ROOT),

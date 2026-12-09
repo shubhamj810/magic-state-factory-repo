@@ -31,7 +31,7 @@ import constructions as K                                         # noqa: E402
 import merge_results as MR                                        # noqa: E402
 import verify_catalog as VC                                       # noqa: E402
 
-UNIFIED = "borrowed_identities/circuits/unified_l3.json"
+UNIFIED = "sources/borrowed_identities/circuits/unified_l3.json"
 
 
 def two_group_rows(payload):

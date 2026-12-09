@@ -57,7 +57,7 @@ WHAT IS RE-DERIVED, PER ROW
     never touches is padding, and ``k`` is the denominator of every rate anyone
     quotes off this table.
 6.  **No pseudo-output.**  The ``k`` output rows are linearly independent MODULO
-    THE CHECK SPAN.  ``theory/02_classification.md`` places a ``k``-output
+    THE CHECK SPAN.  ``docs/theory/02_classification.md`` places a ``k``-output
     factory in the quotient ``V = R(C)/C`` as an independent ``k``-subset:
     everything the gate reads off an output row is invariant under ``a -> a + c``
     for ``c`` in the check span, so an output equal to another one up to check
@@ -138,7 +138,7 @@ THREE IMPLEMENTATIONS, ON PURPOSE
 `faultcore.py` answers 2-7 with bit-level and meet-in-the-middle algorithms that
 reach ``n = 1023`` and ``k = 162``.  On every circuit small enough for them, the
 literal ``C(k,3)`` / ``C(n,4)`` enumerations at the bottom of this file are run
-as well and must agree; so is `factorylib/verification.py`, which shares no code
+as well and must agree; so is `tools/factorylib/verification.py`, which shares no code
 with anything in this folder.  Agreement of three implementations is the point.
 The Clifford correction of 9 has its three as well: the weight expansion that
 derives it, the direct evaluation of the phase that checks it, and the
@@ -161,7 +161,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 sys.path.insert(0, str(HERE))          # run from anywhere: siblings by bare name
-sys.path.insert(0, str(REPO))          # shared factorylib package
+sys.path.insert(0, str(REPO / "tools"))  # shared factorylib package
 
 import catalogfile as CF                                          # noqa: E402
 import constructions as K                                         # noqa: E402
@@ -213,7 +213,7 @@ def persist_metric_cache(path=METRIC_CACHE):
 
 #: Both metrics are minimisations -- over ``GL(k,2)`` for the degree and over a
 #: punctured Reed-Muller coset for the T-count -- and neither is feasible past
-#: ``k = 6`` (theory/01_factories_and_distance.md).  Above it the fields are null
+#: ``k = 6`` (docs/theory/01_factories_and_distance.md).  Above it the fields are null
 #: with a note, never guessed.  Below it the T-count is exact throughout, but
 #: the DEGREE is exact only through ``k = 4``: ``|GL(5,2)| = 1e7`` and
 #: ``|GL(6,2)| = 2e10`` are past exact enumeration, so those rows publish a
@@ -603,7 +603,7 @@ def recompute_metrics(gate, k):
 
     Both numbers minimise over a group that is astronomical past ``k = 6``, so
     above that they are not attempted: a missing number here is MISSING, never
-    estimated.  `theory/01_factories_and_distance.md` is explicit that the whole
+    estimated.  `docs/theory/01_factories_and_distance.md` is explicit that the whole
     point of these two fields is that they are exact.
     """
     if k > METRICS_K_CAP:
@@ -1135,7 +1135,7 @@ def verify_row(row, budget=None, reference=True, evidence_root=None):
     if reference and row["k"] <= REFERENCE_K_CAP \
             and facts["n"] <= REFERENCE_N_CAP \
             and not any(kind == "repeated-column" for kind, _d in problems):
-        # The third opinion: `factorylib/verification.py` shares no code with
+        # The third opinion: `tools/factorylib/verification.py` shares no code with
         # this folder.  It enumerates faults only through weight 4 and reports
         # ">= 5" beyond, so it can confirm a distance below 5 exactly and
         # otherwise only that the floor is not contradicted.

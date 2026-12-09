@@ -40,7 +40,7 @@ THE FAMILIES
     This is ``Two_group.build_gate_set`` (``W_O``, ``W_total``, ``s_S = 1``)
     expanded the way ``unified_search.two_group_gates`` expands it, with the
     output-only gates (``B`` empty) left out, written again here from the
-    definition rather than imported; `borrowed_identities/tests/test_unified.py`
+    definition rather than imported; `sources/borrowed_identities/tests/test_unified.py`
     compares the two on every level-3 row of the upstream large sweep.
 
 ``san-jose-grs``, ``san-jose-curve``

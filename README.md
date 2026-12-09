@@ -78,7 +78,7 @@ frame) and diagonal Clifford corrections. Such circuits prepare the same magic
 state: `T0·T1` and `T0·CS01` are one class. Circuits at different distances are
 always different rows.
 [`master_catalog/glcanon.py`](master_catalog/glcanon.py) decides the relation;
-[`theory/02_classification.md`](theory/02_classification.md) explains it.
+[`docs/theory/02_classification.md`](docs/theory/02_classification.md) explains it.
 
 ### Clifford corrections
 
@@ -116,12 +116,12 @@ other programs. The verifier checks that each file's record is bound to the
 row's columns, and wherever `errorcoeff.py` reaches, its count must agree.
 Since 9 November 2026, 37 rows with `127 <= n < 500` carry counts by two programs
 from the round-6 housekeeping search
-([`round6_certificates/`](round6_certificates/README.md)). The other 132 rows have
+([`certificates/round6/`](certificates/round6/README.md)). The other 132 rows have
 `A_d = null`: circuits of 410 to 4284 rotations at `d >= 6`, and 19 four-block
 circuits at `d = 3` with `n >= 1199`, out of reach of both methods. On
 `410.2.11.a` and `441.1.13.a` a counting theorem for doubled factories gives a
 value and on `462.4.9.a` one program does, which is not enough to store
-([`round6_certificates/`](round6_certificates/README.md)). The count belongs to the stored
+([`certificates/round6/`](certificates/round6/README.md)). The count belongs to the stored
 circuit: another circuit of the same class can have a different `A_d`.
 
 ## Where the protocols come from
@@ -131,19 +131,19 @@ names the papers that credit it, linked where they are published.
 
 | source | what it contributes | regime(s) |
 |---|---|---|
-| **Exhaustive classification**, `n <= 54` (Wills, Jain and Singh; [paper](https://arxiv.org/abs/2609.30860), [code and theory](https://github.com/AWillsQuantum/generalised_triorthogonal_classification), [data](https://figshare.com/articles/dataset/Generalised_Triorthogonal_Code_Classification_Through_Length_54_Data/33717319)) | every generalised triorthogonal protocol with `n <= 54` and exact `d_Z >= 3`, up to CNOT+S. Its 74 Pareto points (undominated in inputs `n` and wires `N`) are copied in [`classification/length54/`](classification/length54/); a test checks that every other class the catalogue holds in that window is dominated by one | `exhaustive classification n<=54 (Pareto point)`, `exhaustive classification n<=54` |
-| **Borrowed-identity searches** (Singh, Gidney and Jones; [paper](https://arxiv.org/abs/2606.28518), [code and data](https://github.com/shraggy/Magic_state_factory_search)) | the paper's catalogue of distance-2 factories: two-group and symmetry-free searches over borrowed-identity circuits. Copied, with an explicit circuit rebuilt for every row, in [`borrowed_identities/`](borrowed_identities/): the first catalogue's 185 level-3 circuits give 179 classes here, and the October 2026 unified search 377 more, 127 of them stored as their construction in the large file. Its larger run of 27 and 28 October gives 697 more, 684 at distance 2 and 13 single-output classes at distance 3, 478 of them in the large file. Not counted as an AI discovery | `borrowed-identity search: two-group`, `borrowed-identity search: symmetry-free`, `borrowed-identity search: SAT recovery` |
+| **Exhaustive classification**, `n <= 54` (Wills, Jain and Singh; [paper](https://arxiv.org/abs/2609.30860), [code and theory](https://github.com/AWillsQuantum/generalised_triorthogonal_classification), [data](https://figshare.com/articles/dataset/Generalised_Triorthogonal_Code_Classification_Through_Length_54_Data/33717319)) | every generalised triorthogonal protocol with `n <= 54` and exact `d_Z >= 3`, up to CNOT+S. Its 74 Pareto points (undominated in inputs `n` and wires `N`) are copied in [`sources/classification/length54/`](sources/classification/length54/); a test checks that every other class the catalogue holds in that window is dominated by one | `exhaustive classification n<=54 (Pareto point)`, `exhaustive classification n<=54` |
+| **Borrowed-identity searches** (Singh, Gidney and Jones; [paper](https://arxiv.org/abs/2606.28518), [code and data](https://github.com/shraggy/Magic_state_factory_search)) | the paper's catalogue of distance-2 factories: two-group and symmetry-free searches over borrowed-identity circuits. Copied, with an explicit circuit rebuilt for every row, in [`sources/borrowed_identities/`](sources/borrowed_identities/): the first catalogue's 185 level-3 circuits give 179 classes here, and the October 2026 unified search 377 more, 127 of them stored as their construction in the large file. Its larger run of 27 and 28 October gives 697 more, 684 at distance 2 and 13 single-output classes at distance 3, 478 of them in the large file. Not counted as an AI discovery | `borrowed-identity search: two-group`, `borrowed-identity search: symmetry-free`, `borrowed-identity search: SAT recovery` |
 | **AI-assisted search** (Jain, Wills and Singh; [paper](https://arxiv.org/abs/2610.06535)) | AI search campaigns run in the companion repository `magic-states-AI`, from punctured simplex and Reed–Muller parents and Wills's parent codes, including the pure-T distillation-exponent (`γ`) frontier, and the public search for generalised triorthogonal protocols at lengths 55–64 | `AI search`, `AI search: …`, `AI search (gamma frontier): …` |
-| **Symmetry-constrained SAT search** (same paper) | CP-SAT searches over symmetric column orbits and ansatz-free SAT, in [`symmetry_sat_search/`](symmetry_sat_search/). Not counted as an AI discovery | `symmetry-SAT search` |
-| **Transversal-T codes** (Jain and Albert; [paper](https://doi.org/10.1109/JSAIT.2025.3570832), [arXiv](https://arxiv.org/abs/2408.12752)) | one-qubit codes with a transversal `T`, built by doubling self-dual and quadratic-residue CSS codes: all fifteen codes of each of the paper's two tables, `[[15,1,3]]` to `[[3239,1,31]]`, rebuilt from the paper's construction in [`transversal_t_codes/`](transversal_t_codes/). 25 new classes, with the paper's distances as certificates. Not counted as an AI discovery | `Jain-Albert doubling: weak triply even family`, `Jain-Albert doubling: triorthogonal family` |
-| **Triply even transversal-T codes** (A. Gong; [note and code](https://github.com/gongaa/RM127/tree/main/triply-even)) | her doubly even self-dual `[[41,1,9]]` and `[[65,1,13]]` codes, doubled with quantum QR codes onto `[[95,1,7]]`: `[[177,1,9]]`, `[[271,1,11]]`, `[[401,1,13]]` and `[[559,1,15]]`, each shorter than the Jain–Albert code of the same distance and needing no `S` or `CZ` correction. Rebuilt in [`transversal_t_codes/`](transversal_t_codes/) from her two self-dual codes. 4 new classes. Her `[[559,1,15]]` doubled on with the paper's self-dual codes gives `[[761,1,17]]` to `[[3195,1,31]]`, each 16 qubits shorter than Table I: 8 more classes, built here and credited to both works. Not counted as an AI discovery | `Gong doubling: triply even family`, `Jain-Albert doubling of Gong's codes` |
+| **Symmetry-constrained SAT search** (same paper) | CP-SAT searches over symmetric column orbits and ansatz-free SAT, in [`sources/symmetry_sat_search/`](sources/symmetry_sat_search/). Not counted as an AI discovery | `symmetry-SAT search` |
+| **Transversal-T codes** (Jain and Albert; [paper](https://doi.org/10.1109/JSAIT.2025.3570832), [arXiv](https://arxiv.org/abs/2408.12752)) | one-qubit codes with a transversal `T`, built by doubling self-dual and quadratic-residue CSS codes: all fifteen codes of each of the paper's two tables, `[[15,1,3]]` to `[[3239,1,31]]`, rebuilt from the paper's construction in [`sources/transversal_t_codes/`](sources/transversal_t_codes/). 25 new classes, with the paper's distances as certificates. Not counted as an AI discovery | `Jain-Albert doubling: weak triply even family`, `Jain-Albert doubling: triorthogonal family` |
+| **Triply even transversal-T codes** (A. Gong; [note and code](https://github.com/gongaa/RM127/tree/main/triply-even)) | her doubly even self-dual `[[41,1,9]]` and `[[65,1,13]]` codes, doubled with quantum QR codes onto `[[95,1,7]]`: `[[177,1,9]]`, `[[271,1,11]]`, `[[401,1,13]]` and `[[559,1,15]]`, each shorter than the Jain–Albert code of the same distance and needing no `S` or `CZ` correction. Rebuilt in [`sources/transversal_t_codes/`](sources/transversal_t_codes/) from her two self-dual codes. 4 new classes. Her `[[559,1,15]]` doubled on with the paper's self-dual codes gives `[[761,1,17]]` to `[[3195,1,31]]`, each 16 qubits shorter than Table I: 8 more classes, built here and credited to both works. Not counted as an AI discovery | `Gong doubling: triply even family`, `Jain-Albert doubling of Gong's codes` |
 | **Literature** | published protocols: Bravyi & Kitaev, Bombín & Martin-Delgado, Bravyi & Haah, Campbell & Howard, Litinski, Nezami & Haah, Haah & Hastings, Jacinto et al., Gong et al., and others. Some are rebuilt from the paper's construction, such as the 72-`T` → `CCZ` protocol at distance 6 of Gong et al., stored as one circuit on 18 wires. | cited in the row's `citations`, linked to the DOI or arXiv page |
 | **Community contributions** | protocols from outside authors, verified here; a class new to the catalogue is cited to its contributor | `community contribution` |
 
 A published class is credited to its paper. The rest
 of the credit rules are in [`master_catalog/README.md`](master_catalog/README.md).
 
-### Distance-2 factories: `borrowed_identities/`
+### Distance-2 factories: `sources/borrowed_identities/`
 
 The catalogue holds distance 2 and up. Most distance-2 classes come from
 S. Singh, C. Gidney and C. Jones, *Borrowed Identities: Malleable Distillation
@@ -152,7 +152,7 @@ Factories and a Unified Numerical Search*,
 distance-2 factories at every level of the Clifford hierarchy, and their code
 and catalogue are in
 [`shraggy/Magic_state_factory_search`](https://github.com/shraggy/Magic_state_factory_search).
-[`borrowed_identities/`](borrowed_identities/) holds a byte-identical copy of
+[`sources/borrowed_identities/`](sources/borrowed_identities/) holds a byte-identical copy of
 that catalogue and code. It also holds an explicit, re-verified circuit for every
 row at levels 2, 3 and 4. Each imported class is credited to the paper, unless
 an earlier work published it, in which case that work alone is credited.
@@ -161,14 +161,14 @@ Only level 3 (`T` inputs) is merged into the master catalogue. The level-2 and
 level-4 circuits stay in that folder. The length-54 classification covers
 `d ≥ 3` only, so its claims say nothing about distance 2.
 
-### Transversal-T codes: `transversal_t_codes/`
+### Transversal-T codes: `sources/transversal_t_codes/`
 
 S. P. Jain and V. V. Albert, *Transversal Clifford and T-gate codes of short
 length and high distance*, IEEE JSAIT 6, 127 (2025),
 [arXiv:2408.12752](https://arxiv.org/abs/2408.12752), build one-qubit codes
 with a transversal `T` gate up to distance 31. The paper prints their
 parameters, not their matrices.
-[`transversal_t_codes/build_codes.py`](transversal_t_codes/build_codes.py)
+[`sources/transversal_t_codes/build_codes.py`](sources/transversal_t_codes/build_codes.py)
 builds every code of both of its tables from the classical codes it names,
 and writes each one as a factory. That is 27 codes, 25 of them new to the
 catalogue.
@@ -185,7 +185,7 @@ counts the other two as sure (the owner's decision of 2026-11-07), so these
 rows are exact at the paper's distance too, and their evidence says which
 inputs come from the paper. Ten of the triorthogonal codes need a `[[69,1,13]]` code. The
 paper takes it from a `[70,35,14]` code that is only formally self-dual.
-[`transversal_t_codes/search_sd70.py`](transversal_t_codes/search_sd70.py)
+[`sources/transversal_t_codes/search_sd70.py`](sources/transversal_t_codes/search_sd70.py)
 found a self-dual `[70,35,12]` code whose words through one coordinate all
 weigh at least 14, which is enough.
 
@@ -197,7 +197,7 @@ whose distance the catalogue does not prove exactly. First it reproduced the
 exact distance of 1,752 rows that are already pinned. On the 62 open rows it
 made eleven exact at `d = 6` with the catalogue's own proof, and certified the
 distance of eighteen more. See
-[`tropidist_certificates/`](tropidist_certificates/README.md).
+[`certificates/tropidist/`](certificates/tropidist/README.md).
 
 A. Gong found two doubly even self-dual codes, `[[41,1,9]]` and `[[65,1,13]]`,
 and doubled them onto `[[95,1,7]]` in a note in her repository
@@ -212,7 +212,7 @@ self-dual codes the paper uses from distance 17 on gives eight more codes,
 `[[761,1,17]]` to `[[3195,1,31]]`, each 16 qubits shorter than the paper's
 Table I code of the same distance. They are built here with the paper's method
 from her codes, and credited to both. See
-[`transversal_t_codes/README.md`](transversal_t_codes/README.md).
+[`sources/transversal_t_codes/README.md`](sources/transversal_t_codes/README.md).
 
 ## Context for AI agents: `agent_context/`
 
@@ -261,18 +261,33 @@ describes what to send and how the maintainers process it.
 | path | purpose |
 |---|---|
 | [`master_catalog/`](master_catalog/) | **the database**, its verifier, merge tool and one-off migrations |
-| [`classification/length54/`](classification/length54/) | the length-54 classification's Pareto frontier (byte-identical copy, CC BY 4.0) |
-| [`borrowed_identities/`](borrowed_identities/) | the Borrowed Identities catalogue and code (Singh, Gidney and Jones), byte-identical, with an explicit circuit for every row |
-| [`transversal_t_codes/`](transversal_t_codes/) | the transversal-T codes of Jain and Albert, rebuilt from the paper's doubling construction, as factories |
-| [`tropidist_certificates/`](tropidist_certificates/) | distances the exact solver tropidist (Cheng, Guo and Pan) certifies on the rows the catalogue does not pin |
-| [`symmetry_sat_search/`](symmetry_sat_search/) | symmetry-slot and ansatz-free SAT search engines and their verified examples |
-| [`parent_first/`](parent_first/) | analyse one check parent, target a gate, or enumerate the gates it carries |
-| [`agent_context/`](agent_context/) | the context pack for agents continuing the search |
-| [`community_contributions/`](community_contributions/) | how outside authors submit protocols, and the tool that checks them |
-| [`factorylib/`](factorylib/) | shared parent model, verification and gate metrics |
-| [`theory/`](theory/) | mathematical notes, result provenance and figures |
 | [`website/`](website/) | the searchable website, built from `master_catalog.json` and deployed to GitHub Pages |
+| [`sources/`](sources/) | where the protocols come from, one folder per source |
+| [`sources/classification/`](sources/classification/) | the length-54 classification's Pareto frontier (byte-identical copy, CC BY 4.0), and the repository's earlier classification stages |
+| [`sources/borrowed_identities/`](sources/borrowed_identities/) | the Borrowed Identities catalogue and code (Singh, Gidney and Jones), byte-identical, with an explicit circuit for every row |
+| [`sources/transversal_t_codes/`](sources/transversal_t_codes/) | the transversal-T codes of Jain and Albert and of A. Gong, rebuilt from their doubling constructions, as factories |
+| [`sources/symmetry_sat_search/`](sources/symmetry_sat_search/) | symmetry-slot and ansatz-free SAT search engines and their verified examples |
+| [`certificates/`](certificates/) | evidence behind distances and `A_d` counts beyond the catalogue's own sweep: [`theorems/`](certificates/theorems/), [`tropidist/`](certificates/tropidist/), [`zaratan/`](certificates/zaratan/) and the research rounds [`round1/`](certificates/round1/), [`round2/`](certificates/round2/), [`round6/`](certificates/round6/) |
+| [`tools/`](tools/) | shared code: [`factorylib/`](tools/factorylib/) (parent model, verification, gate metrics) and [`parent_first/`](tools/parent_first/) (analyse one check parent and the gates it carries) |
+| [`docs/theory/`](docs/theory/) | mathematical notes, result provenance and figures |
+| [`community_contributions/`](community_contributions/) | how outside authors submit protocols, and the tool that checks them |
+| [`agent_context/`](agent_context/) | the context pack for agents continuing the search |
 | [`tests/`](tests/) | what the repository would accept as a result: a mutation sweep over every acceptance boundary, and the exit-code contract |
+
+The folders under `sources/`, `certificates/`, `tools/` and `docs/` sat at the
+top level until 8 December 2026. The code, the documentation and the catalogue
+use the paths above. Records written before that date keep the old paths as
+written: the copied evidence, run logs and the generated catalogues of the
+legacy classification stages, several of which are pinned by SHA-256. An old
+path maps onto a new one by its first folder:
+
+| old | now |
+|---|---|
+| `classification/`, `borrowed_identities/`, `transversal_t_codes/`, `symmetry_sat_search/` | `sources/` + the same name |
+| `theorem_certificates/`, `tropidist_certificates/`, `zaratan_certificates/` | `certificates/theorems/`, `certificates/tropidist/`, `certificates/zaratan/` |
+| `round1_certificates/`, `round2_certificates/`, `round6_certificates/` | `certificates/round1/`, `certificates/round2/`, `certificates/round6/` |
+| `factorylib/`, `parent_first/` | `tools/` + the same name |
+| `theory/` | `docs/theory/` |
 
 ## Setup
 
@@ -311,21 +326,21 @@ expected outputs and runtimes.
 
 - **The length-54 frontier** is copied unmodified from the classification's own
   delivery. Its commit and SHA-256 are in
-  [`classification/length54/README.md`](classification/length54/README.md).
+  [`sources/classification/length54/README.md`](sources/classification/length54/README.md).
 - **The Borrowed Identities catalogue and code** are copied unmodified from
   the upstream repository. The commit and SHA-256s are in
-  [`borrowed_identities/README.md`](borrowed_identities/README.md) and pinned
+  [`sources/borrowed_identities/README.md`](sources/borrowed_identities/README.md) and pinned
   by its tests.
 - **The transversal-T codes** of Jain and Albert are built here from the
   paper's construction, with no files copied. Gong's codes, and the eight
   doubled on from them, are built from her two self-dual codes, whose stabilisers are copied from her repository
   under its MIT licence. See
-  [`transversal_t_codes/README.md`](transversal_t_codes/README.md).
+  [`sources/transversal_t_codes/README.md`](sources/transversal_t_codes/README.md).
 - **Third-party data** the repository uses is listed, with its terms, in
   [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 - **Per-row provenance** is in each row's `sources`: the file, record and
   construction every circuit came from. Where each claim is certified is mapped
-  in [`theory/PROVENANCE.md`](theory/PROVENANCE.md).
+  in [`docs/theory/PROVENANCE.md`](docs/theory/PROVENANCE.md).
 
 ## Licence
 

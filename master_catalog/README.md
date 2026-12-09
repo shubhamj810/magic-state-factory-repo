@@ -5,8 +5,8 @@ collection of factory protocols: one table of **every Clifford level-3, distance
 ≥ 2 factory** this repository holds. Every row carries its own explicit circuit,
 and every published number can be re-derived from that circuit alone. Rows come
 from the exhaustive length-54 classification, the
-[borrowed-identity searches](../borrowed_identities/) of Singh, Gidney and Jones,
-the [transversal-T codes](../transversal_t_codes/) of Jain and Albert, the
+[borrowed-identity searches](../sources/borrowed_identities/) of Singh, Gidney and Jones,
+the [transversal-T codes](../sources/transversal_t_codes/) of Jain and Albert, the
 AI-assisted and SAT searches, the literature and
 [community contributions](../community_contributions/).
 
@@ -24,7 +24,7 @@ AI-assisted and SAT searches, the literature and
 | [`errorcoeff.py`](errorcoeff.py) | the leading error coefficient `A_d`, counted exactly by the MacWilliams identity and by enumeration |
 | [`records.py`](records.py) | which rows are records under the owner's rule, direct sums included (see [Records](#records)); nothing stores the verdict, so it cannot go stale |
 | [`clifford.py`](clifford.py) | the Clifford correction a circuit needs, the rotation powers that avoid it (or the proof that none do), and a direct evaluation of the logical action |
-| [`migrations/`](migrations/) | the one-off scripts that made structural changes to the file (keying on `GL(k,2)` classes, citations, distance certificates, the length-54 classification, source paths, header wording, the distance-2 floor and the Borrowed Identities import, the Clifford corrections, the transversal-T codes), kept so each can be re-run and read |
+| [`migrations/`](migrations/) | the one-off scripts that made structural changes to the file (keying on `GL(k,2)` classes, citations, distance certificates, the length-54 classification, source paths, header wording, the distance-2 floor and the Borrowed Identities import, the Clifford corrections, the transversal-T codes), kept so each can be read and re-run; those dated before 8 December 2026 read their inputs at the folder paths of that time, so they run at a commit from before then |
 | [`reduced_degree_cache.json`](reduced_degree_cache.json) | memoised reduced-degree bounds, so re-verifying a `k = 5, 6` row is a lookup rather than a ~100 s re-search |
 | [`tests/`](tests/) | an independent re-derivation of the shipped file, plus the verifier's and merger's own suites |
 
@@ -79,7 +79,7 @@ every field of a row of the main file except `columns`, plus
   the CCZ frame on F_2^(3q), and the four-block family). The large file's
   header describes every field of each. Each module also holds the check of
   its family's distance theorem from the columns, which
-  [`theorem_certificates/`](../theorem_certificates/README.md) runs. A last family, `explicit`, is no rule at all:
+  [`certificates/theorems/`](../certificates/theorems/README.md) runs. A last family, `explicit`, is no rule at all:
   the columns themselves, compressed with zlib and written in base64, in the
   order they were stored. It holds the four gamma frontier rows from `n = 1675`
   to `1715` (4.3 MB of columns) and the 18 transversal-T rows from
@@ -123,7 +123,7 @@ and
 [`migrations/transversal_t_codes_table1_2026_10_10.py`](migrations/transversal_t_codes_table1_2026_10_10.py)
 merged the codes of S. P. Jain and V. V. Albert (IEEE JSAIT 6, 127 (2025),
 arXiv:2408.12752). They are rebuilt from the paper's doubling construction in
-[`../transversal_t_codes/`](../transversal_t_codes/README.md): `[[15,1,3]]` to
+[`../sources/transversal_t_codes/`](../sources/transversal_t_codes/README.md): `[[15,1,3]]` to
 `[[3239,1,31]]`, all 27 codes of its two tables, 25 of them new classes. Ten of
 them rest on a `[[69,1,13]]` code from a self-dual `[70,35,12]` code found by
 the search in that folder, in place of the paper's formally self-dual
@@ -151,7 +151,7 @@ the Table I code of the same distance.
 records what the exact solver tropidist (Cheng, Guo and Pan,
 arXiv:2611.08247) certifies on the 62 rows this folder did not pin; the
 results and how they were obtained are in
-[`../tropidist_certificates/`](../tropidist_certificates/README.md). Eleven
+[`../certificates/tropidist/`](../certificates/tropidist/README.md). Eleven
 rows near `n = 900` (`901.123.6.a` to `912.112.6.a`) became exact at `d = 6`
 with this folder's own proof, since tropidist found a fault at their proved
 floor. Eighteen more carry its result as a certificate: an exact distance on
@@ -162,7 +162,7 @@ and `d ≥ 7` on four.
 [`migrations/zaratan_certificates_2026_11_07.py`](migrations/zaratan_certificates_2026_11_07.py)
 records the runs of tropidist and of a meet-in-the-middle kernel made on the
 UMD cluster Zaratan and on a laptop on 6 November 2026
-([`../zaratan_certificates/`](../zaratan_certificates/README.md)):
+([`../certificates/zaratan/`](../certificates/zaratan/README.md)):
 `937.87.7.a` at `d = 7`, `742.36.8.a` and `959.65.8.a` at `d = 8`, `988.36.7.a`
 at `d = 7`, `998.26.8.a` at `d ≥ 8`, and a second proof of the doubling
 theorem's value on five transversal-T rows.
@@ -178,10 +178,10 @@ repository is sure of states it, and relabelled them: `177.1.7.a` became
 gave the 18 doubled codes from `[[1301,1,21]]` to `[[3239,1,31]]` the doubling
 theorem's distance, with the Table II distances of Jain and Albert as inputs
 (the length-168 one, 24, is now proved here by
-[`../transversal_t_codes/min_distance.py`](../transversal_t_codes/min_distance.py)),
+[`../sources/transversal_t_codes/min_distance.py`](../sources/transversal_t_codes/min_distance.py)),
 and relabelled them: `2017.1.3.a` became `2017.1.25.a`, for example.
 [`migrations/round2_evidence_2026_11_07.py`](migrations/round2_evidence_2026_11_07.py)
-wrote the records of [`../round2_certificates/`](../round2_certificates/README.md):
+wrote the records of [`../certificates/round2/`](../certificates/round2/README.md):
 faults that make `935.89.7.a`, `936.88.7.a` and `998.26.8.a` exact, more
 evidence on rows such as `599.1.15.a` and `988.36.7.a`, exact `A_d` counts,
 and `d = 6` on the row now labelled `1715.287.6.a`.
@@ -209,7 +209,7 @@ solutions) to 2796, and 49 rows of the round-4 searches to 2845: s4-d8's
 five doublings of held rows with Gong's `[[41,1,9]]` or the quantum QR
 `[[47,1,11]]` blocks (`270.1.10.a`, `318.2.9.a`, `410.2.11.a`, `451.3.9.a`,
 `459.2.9.a`), whose distances are mitml sweeps in
-[`../round1_certificates/`](../round1_certificates/README.md) (weight 10 of
+[`../certificates/round1/`](../certificates/round1/README.md) (weight 10 of
 `410.2.11.a` run on the UMD cluster Zaratan), and 44 of s4-csum's
 contracted direct sums, from `94.6.4.a` to `478.149.4.a`. s4-csum's `[[136,9,4]]` CS was held back,
 since it is a record only if s3-cs's held-back output restrictions are set
@@ -222,7 +222,7 @@ outputs by the neighbour sums of its `T` frame, and two that puncture one column
 of `126.2.6.a` or `222.2.8.a`. Each names its parent; `217.6.7.a` names
 small-d7's circuit of `217.7.7.a`, which the catalogue stored before
 `store_217_7_7_2026_11_07.py`. Six of them have `d` certified by mitml sweeps
-in `../round1_certificates/`, and
+in `../certificates/round1/`, and
 [`migrations/s3cs_faults_2026_11_08.py`](migrations/s3cs_faults_2026_11_08.py)
 made `217.6.7.a` and `319.8.7.a` exact with the research's faults of weight 7,
 which the merge's sweep did not find within its budget. Nine contracted sums
@@ -243,12 +243,12 @@ added s6-beam to the contraction regime's sentence;
 [`migrations/round6_evidence_2026_11_09.py`](migrations/round6_evidence_2026_11_09.py)
 stored `A_d` on 37 rows with `127 <= n < 500` from counts by two programs of the
 round-6 housekeeping search s6-house
-([`../round6_certificates/`](../round6_certificates/README.md)), and added its
+([`../certificates/round6/`](../certificates/round6/README.md)), and added its
 tropidist runs to the distance evidence of `406.3.8.a`, `448.7.8.a` and
 `490.11.8.a`;
 [`migrations/store_217_7_7_2026_11_07.py`](migrations/store_217_7_7_2026_11_07.py)
 stored the `[[217,7,7]]` circuit with the smaller `A_7` (973 against 1,034,
-each counted by two programs in [`../round1_certificates/`](../round1_certificates/README.md));
+each counted by two programs in [`../certificates/round1/`](../certificates/round1/README.md));
 [`migrations/credit_2026_11_07.py`](migrations/credit_2026_11_07.py) credited
 `737.1.17.a` to Berardini et al. and Gong;
 [`migrations/construction_references_2026_11_07.py`](migrations/construction_references_2026_11_07.py)
@@ -278,7 +278,7 @@ added the fields, and [`clifford.py`](clifford.py) explains the method.
 lowered it to 2 and merged two sets of circuits, both through `merge_results`:
 
 - the level-3 circuits of the
-  [Borrowed Identities import](../borrowed_identities/README.md) (Singh, Gidney
+  [Borrowed Identities import](../sources/borrowed_identities/README.md) (Singh, Gidney
   and Jones, arXiv:2606.28518). Their 185 circuits give 179 new classes, 171 at
   distance 2 and 8 single-output classes at distance 3;
 - the 19 distance-2 rows of the symmetry-SAT catalogue, which the old floor
@@ -288,7 +288,7 @@ lowered it to 2 and merged two sets of circuits, both through `merge_results`:
 repository published the tables of one unified search.
 [`migrations/borrowed_identities_unified_2026_10_26.py`](migrations/borrowed_identities_unified_2026_10_26.py)
 merged the 792 level-3 circuits
-[`../borrowed_identities/export_unified.py`](../borrowed_identities/export_unified.py)
+[`../sources/borrowed_identities/export_unified.py`](../sources/borrowed_identities/export_unified.py)
 rebuilt from them: 250 new classes, 187 already held, and 355 pseudo-outputs
 refused, 351 of them the Clifford-padding circuits. New classes are credited to
 the paper, and held classes keep their credit. The large sweep is taken up to
@@ -303,7 +303,7 @@ have been written without a space after the comma (`[0,1,3]`) since then.
 **The larger unified search.** On 27 and 28 October 2026 the upstream
 repository ran the two-group and gluing stages of the unified search up to
 `k = 12` outputs and `N = 18` wires.
-[`../borrowed_identities/export_large_unified.py`](../borrowed_identities/export_large_unified.py)
+[`../sources/borrowed_identities/export_large_unified.py`](../sources/borrowed_identities/export_large_unified.py)
 rebuilt and checked the 1,254 distance-2 rows of its level-3 table, and
 [`migrations/borrowed_identities_large_unified_2026_10_28.py`](migrations/borrowed_identities_large_unified_2026_10_28.py)
 merged them: 684 new classes credited to the paper, 559 already held (they keep
@@ -340,7 +340,7 @@ permutations only) that the legacy classification catalogues use: one class can
 hold several `S_k` classes. [`glcanon.py`](glcanon.py) decides the
 relation from the gate's third finite difference, a symmetric trilinear form
 that transforms covariantly and vanishes exactly on Cliffords; see
-[`theory/02_classification.md`](../theory/02_classification.md) for why it is not
+[`docs/theory/02_classification.md`](../docs/theory/02_classification.md) for why it is not
 the `F_2` truth-table `gl_class` annotation of the classification catalogues.
 
 The retained circuit for a class is the one with the fewest ambient qubits,
@@ -399,7 +399,7 @@ links each published one to its DOI or arXiv page.
   Eastin and Jones, Webster et al., Campbell & Howard, and, for the 15-to-1,
   Bravyi & Kitaev ([`migrations/earliest_reference_2026_10_07.py`](migrations/earliest_reference_2026_10_07.py)).
   The table is in
-  [`../borrowed_identities/README.md`](../borrowed_identities/README.md). A
+  [`../sources/borrowed_identities/README.md`](../sources/borrowed_identities/README.md). A
   distance-2 class only the symmetry-SAT
   search found is credited to the symmetry-and-AI report, unless a published
   work states it (`12.5.2.a`, Campbell & Howard's Example IV.4).
@@ -451,7 +451,7 @@ is also the list of what gets checked.
 | `d_sweep_floor` | only on a row whose `d` rests on its certificate: the floor the sweep itself proves, below `d` |
 | `d_certified_evidence` | `[{"file", "method", "tool"}, ...]`: evidence files in this repository, each holding a record for this circuit, bound by the SHA-256 of its columns, with `method` `theorem` or `exhaustive search`. Required when `d` rests on the certificate |
 | `former_labels` | the labels the row had before its `d` changed; old citations of them still find it, and they are never handed out again |
-| `A_d_evidence` | `[{"file", "tool"}, ...]`: evidence files in this repository, each holding a record for this circuit, bound by the SHA-256 of its columns, that counts exactly `A_d` harmful faults of weight `d`. Present where another program counted `A_d` (since 2026-11-07, [`round2_certificates/`](../round2_certificates/README.md)) |
+| `A_d_evidence` | `[{"file", "tool"}, ...]`: evidence files in this repository, each holding a record for this circuit, bound by the SHA-256 of its columns, that counts exactly `A_d` harmful faults of weight `d`. Present where another program counted `A_d` (since 2026-11-07, [`certificates/round2/`](../certificates/round2/README.md)) |
 | `construction`, `columns_sha256` | only on a row of the large file: the rule that builds `columns`, and the SHA-256 of those columns as compact JSON |
 | `catalog_label` | the row's public name, `n.k.d.x` (e.g. `15.1.3.a`): `d` is the row's distance, and the letters (`a`…`z`, then `ba`, `bb`, … as LMFDB numbers its classes) count the classes at that `(n, k, d)` in the order they entered the catalogue. `merge_results.py` gives a new class the next unused letter, and an improvement keeps the label. A label changes only when the row's `d` does, and the old one stays in `former_labels`; a label is never reused. The verifier checks the format and that no two rows share one. It is also the address of the class's page on the website |
 
@@ -572,7 +572,7 @@ T-count of 1 and pass. A failed row prints its reasons and the exit status is
 non-zero.
 
 Check 6 is the one an incoming search corpus most often fails.
-`theory/02_classification.md` places a `k`-output factory in the quotient
+`docs/theory/02_classification.md` places a `k`-output factory in the quotient
 `V = R(C)/C` as a linearly **independent** `k`-subset: everything the gate reads
 off an output row is invariant under `a → a + c` for `c` in the check span, so
 two outputs differing by a stabiliser are one logical qubit wearing two labels —
@@ -695,9 +695,9 @@ The header, in order:
 
 | regime | a row from it means |
 |---|---|
-| `exhaustive classification n<=54 (Pareto point)` | one of the 74 Pareto points of the exhaustive classification through length 54 ([`../classification/length54/`](../classification/length54/)): nothing with `n ≤ 54`, the same CNOT+S output and the same exact distance uses no more inputs and no more wires, with one strictly fewer |
-| `exhaustive classification n<=54` | inside that classification but not on its frontier; a Pareto point strictly dominates it (tested). The repository's exhaustive `n ≤ 38` classification and rank-7 census are stages of this classification and are credited as it; their directories are in `classification/legacy/` |
-| `symmetry-SAT search` | found by the symmetry-slot or ansatz-free SAT search ([`../symmetry_sat_search/`](../symmetry_sat_search/)); a verified witness, **not** a maximum |
+| `exhaustive classification n<=54 (Pareto point)` | one of the 74 Pareto points of the exhaustive classification through length 54 ([`../sources/classification/length54/`](../sources/classification/length54/)): nothing with `n ≤ 54`, the same CNOT+S output and the same exact distance uses no more inputs and no more wires, with one strictly fewer |
+| `exhaustive classification n<=54` | inside that classification but not on its frontier; a Pareto point strictly dominates it (tested). The repository's exhaustive `n ≤ 38` classification and rank-7 census are stages of this classification and are credited as it; their directories are in `sources/classification/legacy/` |
+| `symmetry-SAT search` | found by the symmetry-slot or ansatz-free SAT search ([`../sources/symmetry_sat_search/`](../sources/symmetry_sat_search/)); a verified witness, **not** a maximum |
 | `AI search` | found by an AI search campaign; a verified witness, **not** a maximum |
 | `AI search: punctured r=7 simplex parents`, `AI search: multi-agent campaign 39<=n<=127` | the named AI campaigns; verified witnesses, **not** maxima |
 | `AI search (gamma frontier): …` | the pure-T distillation-exponent release, split by the construction each record names: from Wills parent codes, contraction of an existing code, logical restriction of a length-54 Pareto point, or (one row) a punctured Reed–Muller code. Verified witnesses; only the release's own frontier points are its lowest `γ` |
@@ -705,25 +705,25 @@ The header, in order:
 | `AI search: pure-T width campaign n=255, 511`, `AI search: pure-T puncture caps`, `AI search: full-simplex pure-T frames` | width and cap witnesses, explicitly **not** rate records |
 | `AI search: generalised triorthogonal search 55<=n<=64` | found by the AI-assisted public search for generalised triorthogonal protocols at lengths 55–64; a verified witness, not a maximum |
 | `community contribution` | a protocol an outside author submitted through [`../community_contributions/`](../community_contributions/), verified here from its columns; a verified witness, not a maximum. Registered the first time one is merged |
-| `borrowed-identity search: two-group`, `borrowed-identity search: symmetry-free` | found by the two searches of Singh, Gidney and Jones (arXiv:2606.28518), imported in [`../borrowed_identities/`](../borrowed_identities/); verified witnesses, not maxima |
+| `borrowed-identity search: two-group`, `borrowed-identity search: symmetry-free` | found by the two searches of Singh, Gidney and Jones (arXiv:2606.28518), imported in [`../sources/borrowed_identities/`](../sources/borrowed_identities/); verified witnesses, not maxima |
 | `AI search: Reed-Muller flat-toggle local search` | the catalogue's own local search of 6 November 2026 over Reed–Muller flat toggles, started from catalogue rows (research/search/toggles/); verified witnesses, not maxima |
-| `AI search: punctured RM(3,10) lift and regrowth` | RM(3,10) punctured at searched sets (Haah and Hastings's construction), from the catalogue's lift search of 6 to 7 November 2026; `d` = 7 or 8 by mitml sweeps run here (`round1_certificates/`) |
-| `AI search: CCZ frame on RM(3,12)` | the CCZ frame with 55 disjoint CCZ triples, `d = 16` by the frame theorem checked from the columns (`theorem_certificates/`) |
+| `AI search: punctured RM(3,10) lift and regrowth` | RM(3,10) punctured at searched sets (Haah and Hastings's construction), from the catalogue's lift search of 6 to 7 November 2026; `d` = 7 or 8 by mitml sweeps run here (`certificates/round1/`) |
+| `AI search: CCZ frame on RM(3,12)` | the CCZ frame with 55 disjoint CCZ triples, `d = 16` by the frame theorem checked from the columns (`certificates/theorems/`) |
 | `AI search: punctured weighted Reed-Muller parents`, `AI search: weighted Reed-Muller parent on 11 variables` | Wills's weighted Reed–Muller codes (arXiv:2608.24000) punctured at searched sets, from the sparse-cells search of 6 November 2026 (`[[480,32,6]]`, `[[479,33,5]]`) and the weighted search of 7 November 2026 (`[[1842,206,7]]`, `[[1845,203,7]]`, `[[1893,155,8]]`, `[[1894,154,8]]`, `d = 8` by mitml sweeps and the fibre theorem) |
-| `AI search (gamma frontier): San-José GRS construction`, `AI search: San-José construction beyond the release` | San-José's construction (arXiv:2609.08203): the gamma frontier release's records, and circuits of the same construction the catalogue's own searches built; `d` from his theorem, its hypotheses checked from the columns (`theorem_certificates/`), exact where a fault of that weight is known |
+| `AI search (gamma frontier): San-José GRS construction`, `AI search: San-José construction beyond the release` | San-José's construction (arXiv:2609.08203): the gamma frontier release's records, and circuits of the same construction the catalogue's own searches built; `d` from his theorem, its hypotheses checked from the columns (`certificates/theorems/`), exact where a fault of that weight is known |
 | `AI search: four-block distance-3 factories` | punctured four-block parents at `d = 3` from the catalogue's second-round strategist and four-block searches; low `A_3` rather than new `(n, k)` |
 | `AI search: small distance-5 and 6 factories` | three small factories at `d = 5` and 6 from the catalogue's second-round search, `[[93,3,5]]`, `[[127,9,5]]` and `[[128,7,6]]`; the sweep here proves each distance |
 | `Vuillot-Breuckmann pin codes`, `Bravyi-Haah distance-2 family`, `Campbell-Howard distance-2 families`, `Berardini et al. doubling` | published factories the catalogue lacked, rebuilt by its second-round search from the constructions their papers give (arXiv:1906.11394, arXiv:1209.2426, arXiv:1606.01904, arXiv:2412.08586) and credited to those papers |
 | `AI search: punctured pin codes` | the same construction with a choice the search made: puncture sets of pin codes it found |
 | `Berardini et al. doubling of Gong's code` | Berardini et al.'s doubling onto A. Gong's `[[559,1,15]]`, which the catalogue's second-round AI search made (`737.1.17.a`); credited to both works and tagged `pre-existing`, as the Jain–Albert doublings of Gong's codes are, with the search named in its provenance |
-| `AI search: symmetric CP-SAT search n<=127`, `AI search: punctured triply even cyclic codes`, `AI search: descent from catalogue rows` | the catalogue's second-round small-factory searches of 7 November 2026: a symmetric CP-SAT search (with, since 8 November, s3-T's `[[77,3,4]]` and `[[85,5,4]]` from the same group-invariant model solved with CryptoMiniSat, the group named in each source), punctured extended triply even cyclic codes, and shortening and output restriction of held rows (credited also to the parent row's works); each row's distance is the sweep's or a mitml sweep run here (`round1_certificates/`) |
+| `AI search: symmetric CP-SAT search n<=127`, `AI search: punctured triply even cyclic codes`, `AI search: descent from catalogue rows` | the catalogue's second-round small-factory searches of 7 November 2026: a symmetric CP-SAT search (with, since 8 November, s3-T's `[[77,3,4]]` and `[[85,5,4]]` from the same group-invariant model solved with CryptoMiniSat, the group named in each source), punctured extended triply even cyclic codes, and shortening and output restriction of held rows (credited also to the parent row's works); each row's distance is the sweep's or a mitml sweep run here (`certificates/round1/`) |
 | `AI search: pin codes with searched relations` | quantum pin codes of Vuillot and Breuckmann (arXiv:1906.11394) whose box-sum relations, and punctures where there are any, the catalogue's small-pin search found (7 November 2026): CCZ rows at `d = 4` from `[[112,27,4]]` to `[[496,164,4]]`, `T` rows at `d = 4` and 6 |
 | `AI search: even CCZ construction` | the catalogue's small-d4 search (7 November 2026): `d = 4` factories of its even CCZ construction, whose punctured parents follow Haah and Hastings (arXiv:1709.02832, Sec. 2.2), 20 CCZ rows from `[[94,16,4]]` to `[[240,74,4]]`, `T` and `CS` rows |
 | `AI search: invariant radical growth` | the catalogue's small-radical search (7 November 2026, after small-d56): exact invariant radical growth on triorthogonal BCH-type check codes, 26 rows from `n = 93` to 512 at `d` from 5 to 8 in the `T`, `CS`, `CCZ` and mixed classes; it also gave the `T` frame in which `[[93,3,5]]` is stored |
 | `AI search: lift of even distance-4 factories` | the catalogue's round-3 small-n search s3-mid (7 November 2026): an even `d = 4` row with one column deleted and moved to the origin, which adds an output (a `T` on it) at `d = 3`; 31 rows from `[[95,24,3]]` to `[[255,85,3]]` |
 | `AI search: paired-column contraction of catalogue rows and their direct sums` | the round-3 searches s3-mid, s3-d56, s3-d7 and s3-T, the round-4 search s4-csum, the round-5 search s5-beam and the round-6 search s6-beam: paired-column contractions (the gamma frontier release's method, `CONTRACTION_PROOF.md`) of a row or a direct sum of rows, with shortenings, deletion of repeated column pairs and output restriction where noted; a contracted sum has fewer inputs than the sum, so it is not a direct sum. 165 rows, among them `[[92,16,4]]`, `[[70,2,5]]` to `[[126,6,6]]`, the T-only `[[57,2,4]]` to `[[243,37,4]]`, and s4-csum's 44 contracted sums from `[[94,6,4]]` to `[[478,149,4]]`. The 27 of those from `n = 302` up are each a single free cross contraction of a direct sum (`n` falls by 2), with no further search, so they were records only through the direct-sum rule, and s6-beam's beams have since beaten 17 of them; s5-beam's nine, from `[[73,3,4]]` to `[[121,6,5]]`; and s6-beam's 83, from `[[119,13,4]]` to `[[495,86,4]]` |
 | `AI search: Golay doubling of catalogue and search rows` | the round-3 search s3-d7: the doubling of Jain and Albert (arXiv:2408.12752) generalised to `k` outputs with Golay `[[23,1,7]]` weak blocks, `d >= min(7, d_t + 2)` (proof in research/search2/s3-d7/REPORT.md, section 2.1), applied to a held or searched row and then contracted where the source says so: T rows from `[[154,2,7]]`, CS rows from `[[148,2,6]]` to `[[304,3,7]]` |
-| `AI search: doubling of catalogue rows with Gong and quadratic-residue blocks` | the round-4 search s4-d8 (8 November 2026): the doubling of Jain and Albert (arXiv:2408.12752) generalised to `k` outputs (s3-d7's proof), with A. Gong's `[[41,1,9]]` or the quantum QR `[[47,1,11]]` code as weak blocks, `d >= min(d_b, d_t + 2)`, applied to a held row: `[[318,2,9]]`, `[[451,3,9]]`, `[[459,2,9]]` (CS), `[[270,1,10]]` and `[[410,2,11]]`; each distance is a mitml sweep (`round1_certificates/`; weight 10 of `[[410,2,11]]` on the UMD cluster Zaratan) and a fault at `d`; credited also to Gong's note or to Jain and Albert, as `177.1.9.a` and `189.1.9.a` are |
+| `AI search: doubling of catalogue rows with Gong and quadratic-residue blocks` | the round-4 search s4-d8 (8 November 2026): the doubling of Jain and Albert (arXiv:2408.12752) generalised to `k` outputs (s3-d7's proof), with A. Gong's `[[41,1,9]]` or the quantum QR `[[47,1,11]]` code as weak blocks, `d >= min(d_b, d_t + 2)`, applied to a held row: `[[318,2,9]]`, `[[451,3,9]]`, `[[459,2,9]]` (CS), `[[270,1,10]]` and `[[410,2,11]]`; each distance is a mitml sweep (`certificates/round1/`; weight 10 of `[[410,2,11]]` on the UMD cluster Zaratan) and a fault at `d`; credited also to Gong's note or to Jain and Albert, as `177.1.9.a` and `189.1.9.a` are |
 | `AI search: CS from a T-only row by output restriction` | the round-3 search s3-cs (7 to 8 November 2026): a `T`-only row with its checks and columns kept and its outputs replaced by the neighbour sums `e_a + e_(a+1)` of its `T` frame, a CNOT change of output basis followed by dropping one output, which gives `CS` on a path of `k - 1` outputs at the parent's `d`; 75 rows from `[[55,6,3]]` to `[[490,11,8]]`, each naming its parent, credited also to the parent's works. The owner decided on 8 November 2026 that these are catalogue entries |
 | `AI search: CS from a two-output T row by one puncture` | the same search: one column of a `T0·T1` row punctured with the form `x0 + x1`, which gives `CS01` at the parent's `d`: `[[125,2,6]]` from `126.2.6.a` and `[[221,2,8]]` from `222.2.8.a` |
 | `AI search: CS from a T-only row by turning columns into outputs` | the round-6 search s6-exact (9 November 2026): a set of columns of a `T`-only row, found by an exact branch-and-bound search, made into outputs, which gives `CS` on a path over the old outputs and those columns: `[[124,3,6]]` from `126.2.6.a`, `[[160,31,3]]` from `175.17.4.a`, `[[187,36,3]]` from `199.25.4.a` and `[[241,46,3]]` from `251.37.4.a` |
@@ -763,7 +763,7 @@ The lower bound is proved one of two ways. On most rows it is the sweep of
 [`migrations/distance_policy_2026_11_07.py`](migrations/distance_policy_2026_11_07.py)),
 a row may instead rest on a certificate the repository is sure of: the
 doubling theorem of Jain and Albert along a chain whose every input distance
-is proved in [`../transversal_t_codes/`](../transversal_t_codes/README.md), or
+is proved in [`../sources/transversal_t_codes/`](../sources/transversal_t_codes/README.md), or
 an exhaustive search by tropidist or by the meet-in-the-middle kernel of the
 Zaratan runs. Such a row carries `d_sweep_floor`, what the sweep alone proves,
 and `d_certified_evidence`, its evidence files. A certificate the repository
@@ -816,8 +816,8 @@ within one output class, not a record in this sense.
 |---|---|---|
 | [`faultcore.py`](faultcore.py) | bit-level gate read-off, output structure, fault search at the scale the catalogue reaches (`n` to 2046, `k` to 373) | the literal `C(k,3)` / `C(n,4)` enumerations kept beside the verifier in [`verify_catalog.py`](verify_catalog.py), on every circuit small enough for both |
 | [`glcanon.py`](glcanon.py) | the `GL(k,2)` class decision: tensor, invariants and a budgeted search | a literal enumeration of `GL(k,2)` on `Z_8` truth tables in [`tests/test_glcanon.py`](tests/test_glcanon.py) — every pair at `k = 2, 3`, random pairs at `k = 4`, and all 9,999,360 frames of `GL(5,2)` for a pair whose invariants agree |
-| [`skcanon.py`](skcanon.py) | the `S_k` frame at widths where `k!` is not a loop | `classification/legacy/exhaustive_n38/dedup.py`, on 1,200 random gates |
-| `factorylib/verification.py` | the repository's standalone verifier, sharing no code with any search or catalogue here | run as a third opinion on every circuit within its reach |
+| [`skcanon.py`](skcanon.py) | the `S_k` frame at widths where `k!` is not a loop | `sources/classification/legacy/exhaustive_n38/dedup.py`, on 1,200 random gates |
+| `tools/factorylib/verification.py` | the repository's standalone verifier, sharing no code with any search or catalogue here | run as a third opinion on every circuit within its reach |
 
 [`tests/`](tests/) re-does the core checks on the shipped file with its **own**
 implementations rather than importing the verifier's, so a mistake has to be
