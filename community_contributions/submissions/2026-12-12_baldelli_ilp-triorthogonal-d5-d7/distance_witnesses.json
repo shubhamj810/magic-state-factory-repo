@@ -1,0 +1,73 @@
+{
+ "[[62,2,5]]": {
+  "support_columns_0based": [
+   0,
+   1,
+   2,
+   34,
+   35
+  ],
+  "weight": 5,
+  "logical_rows_flipped": [
+   0
+  ]
+ },
+ "[[83,3,5]]": {
+  "support_columns_0based": [
+   0,
+   3,
+   4,
+   29,
+   30
+  ],
+  "weight": 5,
+  "logical_rows_flipped": [
+   0
+  ]
+ },
+ "[[146,2,7]]": {
+  "support_columns_0based": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   64,
+   65
+  ],
+  "weight": 7,
+  "logical_rows_flipped": [
+   0
+  ]
+ },
+ "[[150,2,7]]": {
+  "support_columns_0based": [
+   0,
+   1,
+   2,
+   3,
+   13,
+   68,
+   71
+  ],
+  "weight": 7,
+  "logical_rows_flipped": [
+   0
+  ]
+ },
+ "[[187,3,7]]": {
+  "support_columns_0based": [
+   0,
+   1,
+   2,
+   3,
+   13,
+   48,
+   51
+  ],
+  "weight": 7,
+  "logical_rows_flipped": [
+   0
+  ]
+ }
+}
