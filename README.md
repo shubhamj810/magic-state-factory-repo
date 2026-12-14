@@ -199,6 +199,18 @@ made eleven exact at `d = 6` with the catalogue's own proof, and certified the
 distance of eighteen more. See
 [`certificates/tropidist/`](certificates/tropidist/README.md).
 
+### Second proofs by QEDist-RS
+
+QEDist-RS, the Rust solver of J. Y. Lee's QEDist
+([arXiv:2611.21709](https://arxiv.org/abs/2611.21709)) written by T. H. Yang,
+was run on the 142 rows whose exact distance rested on a single certificate.
+It excluded every lighter fault on 46 of them, among them all six that rested
+on tropidist alone, so each now has two independent proofs. On 85 circuits
+derived from catalogue rows, with distances the catalogue's own sweep pinned,
+it returned the same distance every time. It also found a fault on each of the
+33 rows whose distance is open, which bounds the distance from above. See
+[`certificates/qedist/`](certificates/qedist/README.md).
+
 A. Gong found two doubly even self-dual codes, `[[41,1,9]]` and `[[65,1,13]]`,
 and doubled them onto `[[95,1,7]]` in a note in her repository
 [`gongaa/RM127`](https://github.com/gongaa/RM127/tree/main/triply-even). The
@@ -267,7 +279,7 @@ describes what to send and how the maintainers process it.
 | [`sources/borrowed_identities/`](sources/borrowed_identities/) | the Borrowed Identities catalogue and code (Singh, Gidney and Jones), byte-identical, with an explicit circuit for every row |
 | [`sources/transversal_t_codes/`](sources/transversal_t_codes/) | the transversal-T codes of Jain and Albert and of A. Gong, rebuilt from their doubling constructions, as factories |
 | [`sources/symmetry_sat_search/`](sources/symmetry_sat_search/) | symmetry-slot and ansatz-free SAT search engines and their verified examples |
-| [`certificates/`](certificates/) | evidence behind distances and `A_d` counts beyond the catalogue's own sweep: [`theorems/`](certificates/theorems/), [`tropidist/`](certificates/tropidist/), [`zaratan/`](certificates/zaratan/) and the research rounds [`round1/`](certificates/round1/), [`round2/`](certificates/round2/), [`round6/`](certificates/round6/) |
+| [`certificates/`](certificates/) | evidence behind distances and `A_d` counts beyond the catalogue's own sweep: [`theorems/`](certificates/theorems/), [`tropidist/`](certificates/tropidist/), [`qedist/`](certificates/qedist/), [`zaratan/`](certificates/zaratan/) and the research rounds [`round1/`](certificates/round1/), [`round2/`](certificates/round2/), [`round6/`](certificates/round6/) |
 | [`tools/`](tools/) | shared code: [`factorylib/`](tools/factorylib/) (parent model, verification, gate metrics) and [`parent_first/`](tools/parent_first/) (analyse one check parent and the gates it carries) |
 | [`docs/theory/`](docs/theory/) | mathematical notes, result provenance and figures |
 | [`community_contributions/`](community_contributions/) | how outside authors submit protocols, and the tool that checks them |

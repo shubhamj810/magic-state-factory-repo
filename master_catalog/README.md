@@ -167,6 +167,16 @@ UMD cluster Zaratan and on a laptop on 6 November 2026
 at `d = 7`, `998.26.8.a` at `d ≥ 8`, and a second proof of the doubling
 theorem's value on five transversal-T rows.
 
+**Second proofs by QEDist-RS.**
+[`migrations/qedist_certificates_2026_12_14.py`](migrations/qedist_certificates_2026_12_14.py)
+records the runs of QEDist-RS (J. Y. Lee, arXiv:2611.21709; Rust solver by
+T. H. Yang) described in
+[`../certificates/qedist/`](../certificates/qedist/README.md). The 46 rows
+where it excluded every fault below the exact `d` cite it as a second entry of
+`d_certified_evidence`, beside their mitml, tropidist or theorem certificate.
+Each of the 33 open rows now stores the fault QEDist-RS found as `d_witness`,
+with its weight as `d_upper`. No `d` changed.
+
 **Distances that rest on a certificate.**
 [`migrations/distance_policy_2026_11_07.py`](migrations/distance_policy_2026_11_07.py)
 made the certified bound the distance on 31 rows, where an evidence file the

@@ -17614,12 +17614,17 @@
    ],
    "d_certified": 8,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 290.3.8.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 7,
@@ -20179,12 +20184,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 392.8.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -21425,12 +21435,17 @@
    ],
    "d_certified": 8,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 406.4.8.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -24443,12 +24458,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 434.12.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -28174,12 +28194,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 476.16.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -41169,12 +41194,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 518.20.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -47216,12 +47246,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 560.24.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -54988,12 +55023,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 602.28.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -65404,12 +65444,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 644.32.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -78519,12 +78564,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 686.36.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -93802,12 +93852,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked",
+   "d_certified_source": "San-Jos\u00e9's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 728.40.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/theorems/certificates.json",
      "method": "theorem",
      "tool": "San-Jos\u00e9's distance theorem d >= delta - P, its hypotheses checked from the columns by master_catalog/construction_sanjose.py (hypothesis_check)"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -152721,12 +152776,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked",
+   "d_certified_source": "mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 928.62.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/round1/certificates.json",
      "method": "exhaustive search",
      "tool": "mitml, the meet-in-the-middle sweep of the second-round distance search (certificates/round2/evidence/distances/mitml/mitml.c), run here by certificates/round1/sweep.py"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -152984,12 +153044,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked",
+   "d_certified_source": "mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 930.94.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/round1/certificates.json",
      "method": "exhaustive search",
      "tool": "mitml, the meet-in-the-middle sweep of the second-round distance search (certificates/round2/evidence/distances/mitml/mitml.c), run here by certificates/round1/sweep.py"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -153259,12 +153324,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked",
+   "d_certified_source": "mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 931.93.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/round1/certificates.json",
      "method": "exhaustive search",
      "tool": "mitml, the meet-in-the-middle sweep of the second-round distance search (certificates/round2/evidence/distances/mitml/mitml.c), run here by certificates/round1/sweep.py"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -153524,12 +153594,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked",
+   "d_certified_source": "mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 932.92.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/round1/certificates.json",
      "method": "exhaustive search",
      "tool": "mitml, the meet-in-the-middle sweep of the second-round distance search (certificates/round2/evidence/distances/mitml/mitml.c), run here by certificates/round1/sweep.py"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -153787,12 +153862,17 @@
    ],
    "d_certified": 7,
    "d_certified_is_exact": true,
-   "d_certified_source": "mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked",
+   "d_certified_source": "mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 933.91.7.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/round1/certificates.json",
      "method": "exhaustive search",
      "tool": "mitml, the meet-in-the-middle sweep of the second-round distance search (certificates/round2/evidence/distances/mitml/mitml.c), run here by certificates/round1/sweep.py"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 6,
@@ -206221,12 +206301,17 @@
    "poly_degree_note": "not computed: exact minimisation is over GL(373,2) and a punctured RM(373-4,373) coset, neither feasible at k=373",
    "d_certified": 4,
    "d_certified_is_exact": true,
-   "d_certified_source": "gamma frontier release record one_heavy_large_1675_373_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1675.373.3.a)",
+   "d_certified_source": "gamma frontier release record one_heavy_large_1675_373_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1675.373.3.a); independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 4 (certificates/qedist/certificates.json, record 1675.373.4.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/tropidist/certificates.json",
      "method": "exhaustive search",
      "tool": "tropidist pipeline"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 3,
@@ -207049,12 +207134,17 @@
    "poly_degree_note": "not computed: exact minimisation is over GL(372,2) and a punctured RM(372-4,372) coset, neither feasible at k=372",
    "d_certified": 4,
    "d_certified_is_exact": true,
-   "d_certified_source": "gamma frontier release record one_heavy_large_1676_372_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1676.372.3.a)",
+   "d_certified_source": "gamma frontier release record one_heavy_large_1676_372_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1676.372.3.a); independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 4 (certificates/qedist/certificates.json, record 1676.372.4.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/tropidist/certificates.json",
      "method": "exhaustive search",
      "tool": "tropidist pipeline"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 3,
@@ -207967,12 +208057,17 @@
    "poly_degree_note": "not computed: exact minimisation is over GL(365,2) and a punctured RM(365-4,365) coset, neither feasible at k=365",
    "d_certified": 4,
    "d_certified_is_exact": true,
-   "d_certified_source": "gamma frontier release record one_heavy_large_1683_365_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1683.365.3.a)",
+   "d_certified_source": "gamma frontier release record one_heavy_large_1683_365_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1683.365.3.a); independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 4 (certificates/qedist/certificates.json, record 1683.365.4.a)",
    "d_certified_evidence": [
     {
      "file": "certificates/tropidist/certificates.json",
      "method": "exhaustive search",
      "tool": "tropidist pipeline"
+    },
+    {
+     "file": "certificates/qedist/certificates.json",
+     "method": "exhaustive search",
+     "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py"
     }
    ],
    "d_sweep_floor": 3,
@@ -275280,8 +275375,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 29,
+   "d_witness": [4,6,7,14,15,17,22,23,24,26,30,35,37,39,44,45,46,48,51,53,55,59,62,68,72,77,78,80,653],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -282318,8 +282413,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 32,
+   "d_witness": [3,9,11,15,21,22,23,26,27,28,31,32,42,51,62,63,64,65,66,67,70,71,78,80,81,82,83,84,85,90,91,1065],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -289611,8 +289706,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 33,
+   "d_witness": [6,8,9,10,11,13,15,19,21,27,32,34,37,38,47,48,49,53,56,58,61,62,68,72,74,78,81,85,92,93,96,100,623],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -297175,8 +297270,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 38,
+   "d_witness": [3,6,8,10,14,15,16,17,18,25,27,29,30,32,33,35,37,40,42,49,50,51,55,60,67,69,73,75,77,80,81,83,88,90,96,101,104,504],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -305162,8 +305257,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 39,
+   "d_witness": [1,2,3,6,8,10,20,22,24,25,30,32,34,39,47,48,49,53,58,59,60,62,63,65,71,74,76,78,81,82,85,88,94,96,100,102,107,116,1888],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -313360,8 +313455,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 43,
+   "d_witness": [0,4,5,6,7,10,11,14,18,22,24,32,33,37,40,41,46,51,53,60,61,62,65,68,70,71,73,75,80,81,82,84,85,89,93,100,105,107,108,112,116,119,174],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -322270,8 +322365,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 48,
+   "d_witness": [2,3,5,8,9,11,13,15,20,21,25,33,37,39,40,42,43,45,47,50,55,60,66,68,70,71,73,78,79,80,81,85,86,87,89,90,92,96,99,100,104,110,114,115,117,118,120,409],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -331312,8 +331407,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 49,
+   "d_witness": [7,9,10,18,21,26,27,28,29,30,31,35,37,41,42,44,49,53,58,61,63,69,72,73,77,79,81,83,86,88,89,90,92,99,102,103,104,105,106,107,111,117,119,120,125,126,129,135,1640],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -587886,8 +587981,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 41,
+   "d_witness": [1,3,8,12,15,18,20,24,26,27,29,31,35,37,39,40,42,43,54,56,57,58,59,61,63,68,77,81,85,88,89,91,93,94,97,98,109,117,118,120,2520],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -621372,8 +621467,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 46,
+   "d_witness": [4,8,10,17,23,26,27,28,30,31,34,37,38,39,40,42,45,54,58,63,64,68,73,76,77,80,82,89,91,92,93,95,97,99,100,101,103,104,109,110,115,118,119,121,126,184],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -655672,8 +655767,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 48,
+   "d_witness": [2,7,10,11,12,14,15,19,20,21,24,27,32,36,38,42,46,48,49,52,53,54,55,64,66,68,70,72,78,83,84,90,93,94,102,105,108,112,114,116,117,121,122,124,130,131,134,1509],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -690379,8 +690474,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 51,
+   "d_witness": [0,1,2,3,4,7,8,11,16,17,24,26,35,37,41,43,46,47,52,61,62,64,67,68,70,71,74,75,80,82,86,87,89,94,95,96,97,100,104,105,107,110,114,126,130,131,135,137,138,139,3591],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -725466,8 +725561,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 54,
+   "d_witness": [2,6,8,11,15,19,21,22,24,31,32,40,42,44,47,48,52,56,57,59,62,67,77,78,81,85,87,88,89,92,94,95,99,101,103,106,107,112,113,114,116,117,124,129,132,133,136,140,141,143,146,148,151,3374],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -761123,8 +761218,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 58,
+   "d_witness": [6,9,10,14,16,17,18,21,24,26,29,35,36,42,43,45,48,51,52,58,60,61,65,69,70,71,73,79,85,86,90,92,93,99,100,101,105,108,110,112,117,122,123,124,125,126,133,134,135,139,146,148,150,151,155,156,158,2391],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -797361,8 +797456,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 64,
+   "d_witness": [1,4,6,8,13,14,15,22,24,25,26,28,29,33,34,36,38,45,49,53,59,62,63,66,69,70,72,73,78,81,84,85,86,87,91,93,99,101,107,108,109,110,111,112,113,116,117,119,123,128,129,133,137,140,142,147,149,152,154,162,163,165,166,1226],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -834182,8 +834277,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 66,
+   "d_witness": [0,2,5,6,7,9,23,24,26,28,29,30,32,34,39,40,42,44,45,48,52,55,59,62,65,71,72,76,77,78,79,80,83,93,103,111,115,116,117,118,121,123,125,128,130,131,133,137,141,142,147,153,154,155,157,159,162,163,164,166,167,169,172,173,175,1208],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -871581,8 +871676,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 66,
+   "d_witness": [1,8,10,17,19,21,25,29,32,35,36,39,40,45,47,56,58,64,69,72,75,78,87,91,92,93,94,96,100,101,102,103,104,105,108,110,112,115,121,122,123,124,131,134,142,143,145,147,151,153,154,155,156,158,161,163,166,168,169,170,171,172,177,178,180,2774],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -909565,8 +909660,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 72,
+   "d_witness": [4,6,9,10,14,17,19,24,27,29,34,38,39,40,41,42,43,44,45,46,54,58,59,65,71,72,73,78,79,84,89,90,91,93,98,99,102,103,104,111,116,117,118,120,121,129,130,133,135,139,143,147,148,150,151,153,158,159,160,168,169,171,172,173,174,175,177,179,183,188,193,2924],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -948135,8 +948230,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 71,
+   "d_witness": [3,13,16,19,20,21,23,28,29,30,31,33,34,37,38,42,44,48,54,55,64,67,69,74,75,80,82,84,87,89,93,94,95,96,97,99,102,103,104,105,113,120,124,133,135,137,138,147,148,149,152,153,156,157,163,164,165,169,170,173,175,180,183,184,193,194,196,197,200,201,4133],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -987461,8 +987556,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 78,
+   "d_witness": [3,7,8,9,10,11,12,13,24,27,32,33,34,35,37,41,42,44,50,51,53,55,57,65,68,69,70,78,79,82,83,88,92,94,95,96,97,107,108,111,112,118,119,120,123,124,127,128,131,132,133,134,138,140,141,145,147,152,154,158,159,160,162,164,169,172,175,177,178,182,184,192,194,199,205,206,207,1355],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1027227,8 +1027322,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 80,
+   "d_witness": [0,3,5,9,10,11,14,16,17,18,24,25,29,30,33,35,49,50,51,53,55,59,60,61,63,64,70,72,73,74,76,77,79,80,83,86,90,95,96,97,100,104,107,111,123,125,127,130,132,133,134,135,138,139,149,151,154,158,161,162,163,164,165,169,170,175,176,181,187,188,192,196,197,198,212,214,216,217,221,2868],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1067631,8 +1067726,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 80,
+   "d_witness": [0,3,5,9,10,11,14,16,17,18,24,25,29,30,33,35,49,50,51,53,55,59,60,61,63,64,70,72,73,74,76,77,79,80,83,86,90,95,96,97,100,104,107,111,123,125,127,130,132,133,134,135,138,139,149,151,154,158,161,162,163,164,165,169,170,175,176,181,187,188,192,196,197,198,212,214,216,217,221,2868],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1108874,8 +1108969,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 93,
+   "d_witness": [4,6,9,10,14,15,19,21,23,28,29,30,31,32,34,35,36,38,39,41,42,43,44,45,49,58,59,61,66,68,69,70,71,72,75,76,77,81,84,87,90,92,94,95,100,102,103,107,108,110,111,113,116,117,119,120,125,127,129,131,132,133,139,146,147,149,153,155,164,166,169,176,177,181,186,188,196,197,200,207,208,212,214,215,216,220,222,223,226,231,232,233,3805],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1150772,8 +1150867,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 91,
+   "d_witness": [0,3,4,5,7,9,10,14,19,22,28,31,34,37,39,41,42,44,48,49,50,56,57,58,63,64,66,67,69,72,74,75,76,80,81,82,83,85,94,96,99,100,105,106,107,108,112,113,114,118,119,122,136,139,141,142,150,151,152,154,156,157,160,162,171,172,173,174,175,178,179,181,182,183,195,196,198,199,200,202,208,214,215,216,218,223,224,229,230,236,3370],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1193052,8 +1193147,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 100,
+   "d_witness": [4,5,6,7,8,13,14,15,17,23,24,26,29,30,31,32,33,36,45,46,50,59,61,63,64,72,74,79,80,84,87,88,93,101,102,103,110,112,114,117,119,122,125,130,131,134,146,147,150,151,153,154,155,158,160,166,167,169,170,172,173,174,175,176,180,183,186,188,189,191,195,196,197,198,199,201,205,208,211,215,216,217,218,219,220,221,223,224,225,229,232,233,234,235,241,243,244,245,248,1274],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1235887,8 +1235982,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 102,
+   "d_witness": [0,2,6,7,8,13,14,19,20,23,28,29,31,32,33,34,35,41,42,52,54,58,60,62,63,65,67,72,74,79,80,82,83,86,88,90,91,93,96,98,99,104,107,113,115,118,119,123,124,127,130,131,132,134,135,136,142,143,145,147,152,158,159,160,161,164,166,167,168,169,172,174,176,179,180,182,184,185,191,192,193,203,204,206,209,212,214,216,221,229,230,234,237,238,243,246,247,251,252,256,260,2152],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1279346,8 +1279441,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 104,
+   "d_witness": [1,10,12,16,17,19,21,23,28,30,35,38,41,48,50,55,63,64,66,67,68,69,71,73,77,78,80,82,85,86,87,88,89,90,91,92,93,94,95,96,98,100,101,102,106,108,113,114,119,121,125,128,129,132,139,141,142,143,145,146,147,148,151,161,164,166,167,172,175,176,177,178,179,180,181,183,191,193,195,196,197,200,205,206,208,209,211,212,225,230,232,233,235,236,243,245,247,251,258,259,260,263,264,2033],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1323509,8 +1323604,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 106,
+   "d_witness": [2,3,6,12,15,16,20,22,24,32,33,35,38,41,43,44,47,48,52,53,56,57,59,69,72,73,76,77,80,84,85,88,90,94,95,96,99,102,106,108,110,112,122,123,126,128,130,133,134,137,139,145,148,153,155,158,161,162,163,169,170,172,174,180,181,182,184,186,187,192,193,197,200,201,203,204,206,207,212,213,216,221,225,226,228,229,231,232,240,241,242,243,245,246,247,248,249,254,259,261,263,266,267,269,271,2386],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1368142,8 +1368237,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 109,
+   "d_witness": [1,3,4,8,14,18,20,23,25,32,35,36,40,41,43,50,53,55,57,62,63,65,66,68,70,71,73,74,77,78,80,81,82,83,86,95,96,98,100,101,102,103,106,108,109,115,116,118,119,123,124,127,128,132,133,145,153,154,155,158,160,161,164,167,168,169,170,179,180,181,185,189,192,193,194,195,203,207,210,212,214,216,217,220,224,226,227,229,234,237,238,239,242,244,245,248,250,251,252,256,258,261,263,266,267,272,273,278,298],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1413505,8 +1413600,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 116,
+   "d_witness": [2,5,8,10,14,16,20,21,23,27,28,32,35,39,41,50,51,53,55,60,61,62,65,66,68,71,73,74,75,76,77,79,81,82,87,89,92,93,94,95,99,100,103,107,108,110,111,113,115,118,120,123,133,135,141,142,145,147,151,154,155,156,158,161,168,169,171,172,175,176,179,181,182,183,184,191,194,196,199,206,208,214,215,216,221,223,225,228,229,230,234,239,240,242,247,248,251,252,253,255,260,262,263,264,265,266,268,273,275,276,280,284,287,288,289,423],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1459434,8 +1459529,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 119,
+   "d_witness": [2,6,9,10,16,17,18,19,23,24,25,27,29,30,36,37,40,43,44,46,47,49,50,51,53,56,57,58,64,76,78,79,81,82,83,88,89,94,95,96,101,102,103,104,106,108,109,110,112,115,117,120,124,128,133,135,136,139,148,152,167,168,171,172,173,175,176,179,184,185,188,189,191,199,203,207,212,214,215,217,218,219,220,222,226,227,230,232,234,236,238,239,240,244,246,249,254,255,257,258,262,264,265,266,268,271,273,275,278,281,284,287,288,292,293,294,295,297,3678],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1506091,8 +1506186,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 122,
+   "d_witness": [0,4,7,9,17,18,24,25,26,27,31,32,38,40,41,43,45,50,57,60,63,65,69,71,74,75,78,79,81,82,83,84,85,91,92,94,97,99,105,108,109,111,112,113,116,117,120,125,129,135,137,138,146,147,149,150,154,155,157,158,169,170,172,173,176,177,178,181,182,184,185,189,194,196,197,207,209,210,215,224,225,228,229,230,231,239,240,241,244,245,247,248,252,256,258,261,262,263,265,266,267,268,269,271,273,274,275,276,277,278,280,281,282,286,288,291,292,297,298,299,302,935],
    "A_d": null,
    "clifford_correction": {
     "S": [
@@ -1553487,8 +1553582,8 @@
    "gate_family_gate": null,
    "gate_family_human": null,
    "d_is_exact": false,
-   "d_upper": null,
-   "d_witness": null,
+   "d_upper": 124,
+   "d_witness": [1,2,3,6,12,14,15,18,22,24,27,31,35,39,41,42,45,48,49,51,52,53,57,61,63,64,65,68,74,75,77,80,83,85,87,88,90,91,96,98,100,101,102,104,108,110,116,117,120,121,123,125,126,127,130,131,133,135,138,140,142,145,146,147,150,151,155,171,172,176,178,179,181,182,183,184,185,187,188,192,193,201,202,204,205,206,207,219,220,221,223,226,230,232,234,236,238,242,245,246,247,254,259,261,263,265,266,268,274,277,281,284,288,292,298,299,301,302,305,308,309,311,314,4588],
    "A_d": null,
    "clifford_correction": {
     "S": [

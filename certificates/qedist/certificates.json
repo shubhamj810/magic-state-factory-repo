@@ -1,0 +1,952 @@
+{
+ "about": "QEDist-RS runs on the CSS form of each circuit (certificates/qedist/convert.py), each input rebuilt from the stored columns and matched to its recorded SHA-256. Written by certificates/qedist/assemble.py. lower_bound: QEDist-RS excluded every harmful fault below it; witness: the row's fault at that weight.",
+ "method": "exhaustive search",
+ "tool": "QEDist-RS 1.0.0, the Rust solver of QEDist (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist), run here on the CSS form of the circuit written by certificates/qedist/convert.py",
+ "validation": {
+  "second": {
+   "runs": 142,
+   "exclusions": 46
+  },
+  "upper": {
+   "runs": 33,
+   "witnesses": 33
+  },
+  "controls": {
+   "variants": 85,
+   "agree": 85,
+   "from_rows": 29
+  }
+ },
+ "records": [
+  {
+   "label": "176.1.8.a",
+   "n": 176,
+   "k": 1,
+   "N": 46,
+   "columns_sha256": "c2c84c9dd3c6689122a52b3b19beaacdc0e6e02215a5029fc43c709796b03fab",
+   "lower_bound": 8,
+   "witness": [
+    0,
+    2,
+    4,
+    17,
+    40,
+    149,
+    163,
+    165
+   ],
+   "input_sha256": "35fe4da34d0dff2f4fec667f92a5b5e9c4c69a81df79dc5293160360f958ad9a",
+   "seconds": 0.1,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "221.2.8.a",
+   "n": 221,
+   "k": 2,
+   "N": 37,
+   "columns_sha256": "5cea4c981ae039321e3f25735cb16eb98b1e9de0b9a0ed9d798f47f82f18c5c8",
+   "lower_bound": 8,
+   "witness": [
+    0,
+    3,
+    31,
+    100,
+    109,
+    140,
+    156,
+    176
+   ],
+   "input_sha256": "23ea5e6fb9fc3671b5e42c8ca45ac3301bd741560332e18bf3bdcbe84025af99",
+   "seconds": 22.1,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "222.2.8.a",
+   "n": 222,
+   "k": 2,
+   "N": 38,
+   "columns_sha256": "982f26486832fb30efa2c079f1b5193693dc78e5d7e9c7222ea5a20916f9bee6",
+   "lower_bound": 8,
+   "witness": [
+    0,
+    2,
+    34,
+    37,
+    44,
+    78,
+    120,
+    214
+   ],
+   "input_sha256": "b393804f72cd093e385d83e46b6c4bcb74afc439549c32c419b69a4bcebf8978",
+   "seconds": 22.4,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "256.20.8.a",
+   "n": 256,
+   "k": 20,
+   "N": 45,
+   "columns_sha256": "89f28b507e7f0284512fe3f4956b684aaee5ac1c16e723c3b01755d863b169ed",
+   "lower_bound": 8,
+   "witness": [
+    0,
+    2,
+    4,
+    5,
+    9,
+    29,
+    56,
+    182
+   ],
+   "input_sha256": "2db16593a87db3f0dd57ec827931abb51994db31a51eef94fed299f50d007f79",
+   "seconds": 1.5,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "270.1.10.a",
+   "n": 270,
+   "k": 1,
+   "N": 70,
+   "columns_sha256": "5031b0aca5ca27dfd1c47cf5d6b4573763daed051fa8dd7274f05f576945c933",
+   "lower_bound": 10,
+   "witness": [
+    3,
+    4,
+    95,
+    96,
+    99,
+    117,
+    135,
+    245,
+    259,
+    264
+   ],
+   "input_sha256": "45c8144f091bc85ed40449221f5e159204d6a57228cc3a2a0907e528757d2b9b",
+   "seconds": 0.9,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "290.3.8.a",
+   "n": 290,
+   "k": 3,
+   "N": 38,
+   "columns_sha256": "b6e82c5f41e400e46c910cf09135f07685ecb0280ceada5f421b3bfc9c613881",
+   "lower_bound": 8,
+   "witness": [
+    16,
+    33,
+    47,
+    80,
+    94,
+    214,
+    235,
+    250
+   ],
+   "input_sha256": "6166522b7af3fefb8c8afe22272d68d6b5af6a27d33f60f87c10b6147f85a69b",
+   "seconds": 57.5,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "318.2.9.a",
+   "n": 318,
+   "k": 2,
+   "N": 78,
+   "columns_sha256": "7a24ec10dc35198a2a939ad841d4f0d34307120efc5ba11c933342cef974a952",
+   "lower_bound": 9,
+   "witness": [
+    0,
+    1,
+    2,
+    6,
+    13,
+    14,
+    95,
+    96,
+    149
+   ],
+   "input_sha256": "6c5ea3bd8227228b2ead85010946160c63098424ed2b567bf603f301ba259d6c",
+   "seconds": 0.2,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "333.9.7.a",
+   "n": 333,
+   "k": 9,
+   "N": 46,
+   "columns_sha256": "d7ed104e8b3a1940257f5fff8d614d8250ce5525c3bfc55be8120a96fcbdeae1",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    4,
+    12,
+    114,
+    171,
+    180,
+    331
+   ],
+   "input_sha256": "63bbf3ec58577b660a1413c4332a87fe257275dde30298aa6427add1c5d02769",
+   "seconds": 5.8,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "341.10.7.a",
+   "n": 341,
+   "k": 10,
+   "N": 45,
+   "columns_sha256": "e5026deed1af9de46a26abba06a756ef85fc71e39a4e8f4280f8c7db1073d025",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    1,
+    2,
+    10,
+    16,
+    19,
+    22
+   ],
+   "input_sha256": "959c2391de6f107edbd88a2ac1afbc6872ad5c04c4ad88b284d4f81a5612055a",
+   "seconds": 5.8,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "341.11.7.a",
+   "n": 341,
+   "k": 11,
+   "N": 46,
+   "columns_sha256": "246e6b1e1311233173e07ada0a00295eb0503aed6d75a38eab7b6549e8144014",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    11,
+    22,
+    110,
+    143,
+    154,
+    286
+   ],
+   "input_sha256": "e523381af67767a6a6e351aaed443e0fb8f07536b68e63884a463703d737c32c",
+   "seconds": 5.8,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "348.22.7.a",
+   "n": 348,
+   "k": 22,
+   "N": 70,
+   "columns_sha256": "80ade620a8061f49baf2d3c2a890a251a668678c8f9541411edc8eb675fdb41b",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    1,
+    3,
+    5,
+    12,
+    20,
+    26
+   ],
+   "input_sha256": "d1a9ce3f90294ee6b188af52e7d406ad944918304c7d6e54e7e2886f4e883349",
+   "seconds": 1.5,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "371.11.7.a",
+   "n": 371,
+   "k": 11,
+   "N": 50,
+   "columns_sha256": "1630c54356b900a609a06cd4805ac95bf4da0a99b72b2ac62133e9f6040e10f6",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    6,
+    9,
+    12,
+    197,
+    336,
+    360
+   ],
+   "input_sha256": "cca0f8d9107f47ddcc50cf67037d97e4b764a0f10e2e04e881be2209e532238c",
+   "seconds": 9.5,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "381.24.7.a",
+   "n": 381,
+   "k": 24,
+   "N": 59,
+   "columns_sha256": "6e22dd416d4ac34fc5464a9df6f656a9f9c907155e27b6e8607cda5189ec15dd",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    4,
+    28,
+    43,
+    79,
+    254,
+    301
+   ],
+   "input_sha256": "94a3b5ba49ca24c6c45682100dd733d4b071b0946a9049acf241c3a86e69aec9",
+   "seconds": 4.3,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "382.21.8.a",
+   "n": 382,
+   "k": 21,
+   "N": 57,
+   "columns_sha256": "ac0c501c15765757ca3aff1bc1a4f09cb3a637e60d5645da6e603e63b42ba325",
+   "lower_bound": 8,
+   "witness": [
+    0,
+    3,
+    4,
+    59,
+    125,
+    142,
+    206,
+    249
+   ],
+   "input_sha256": "a7fdf01c53300943e0cc8863cbcb7c297d10293e9ed4731bf0429a488db39f91",
+   "seconds": 4.4,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "392.8.7.a",
+   "n": 392,
+   "k": 8,
+   "N": 44,
+   "columns_sha256": "cbaefa5f0249324c767bfabd243960184b0e49725a6f52641bb4c8c3b6582b26",
+   "lower_bound": 7,
+   "witness": [
+    67,
+    151,
+    228,
+    242,
+    308,
+    329,
+    363
+   ],
+   "input_sha256": "a4d268cf8b9bd8f4774298dacd0dcadbd7f335faed2aab046d339a4aa2b0a804",
+   "seconds": 8.6,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "406.4.8.a",
+   "n": 406,
+   "k": 4,
+   "N": 46,
+   "columns_sha256": "ca25b7020ea65ec756b01f0e60bb2b7be9d5d8b1620d5393d83b0df1605d87c3",
+   "lower_bound": 8,
+   "witness": [
+    6,
+    187,
+    221,
+    230,
+    242,
+    292,
+    335,
+    351
+   ],
+   "input_sha256": "90cf9396d38505d299c594abf222c7eae22b40277ac6c139bf9365a76ffb2bca",
+   "seconds": 509.5,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "432.14.7.a",
+   "n": 432,
+   "k": 14,
+   "N": 75,
+   "columns_sha256": "1c7169b97376373ac05ac0ebd2970b8904355e2a46627ba0c05d45b55070d175",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    2,
+    40,
+    52,
+    118,
+    141,
+    164
+   ],
+   "input_sha256": "7658ea617d1919290bd0e6b9de2d8a106137f3b45b279999d019cdaf2bd23c86",
+   "seconds": 1.5,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "434.12.7.a",
+   "n": 434,
+   "k": 12,
+   "N": 48,
+   "columns_sha256": "840fa398c5e9b635490ece5fae1ae18c859eb58dbbe525af4ad1188a9fa2421a",
+   "lower_bound": 7,
+   "witness": [
+    15,
+    135,
+    222,
+    256,
+    280,
+    350,
+    364
+   ],
+   "input_sha256": "f1988cda45ee3584d0ff7c9b234be7ce733df0df76e623fffefc7c585f5f0c49",
+   "seconds": 15.7,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "451.3.9.a",
+   "n": 451,
+   "k": 3,
+   "N": 104,
+   "columns_sha256": "32433628f8a0668ad56d8b0aa9d81660ad5f4f8e062f827c5564992d1d74b102",
+   "lower_bound": 9,
+   "witness": [
+    0,
+    4,
+    7,
+    17,
+    35,
+    36,
+    131,
+    156,
+    269
+   ],
+   "input_sha256": "e158c1da4e5c17d008364374999518aa233ceaf7678b73db2a30dcb34651f0a0",
+   "seconds": 2.5,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "459.2.9.a",
+   "n": 459,
+   "k": 2,
+   "N": 105,
+   "columns_sha256": "3a9ab2316e5b40fe5c2b13b15aed7c418afc9576f02666c523ef61c55d7fc43b",
+   "lower_bound": 9,
+   "witness": [
+    0,
+    1,
+    3,
+    5,
+    29,
+    49,
+    66,
+    74,
+    76
+   ],
+   "input_sha256": "82a06dff233a7b6f0d51cedf70b509abf80c7b53b64eb7df89dd21e57aafb086",
+   "seconds": 2.7,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "470.28.7.a",
+   "n": 470,
+   "k": 28,
+   "N": 82,
+   "columns_sha256": "9c8f7d3120af97d42950944e4be54d7124dbc811e470189f47588d5f5fedbc8e",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    1,
+    92,
+    131,
+    153,
+    176,
+    466
+   ],
+   "input_sha256": "29c5161cfc64ea3061fdd59a7d60d054fff28e579333da0282b593375f614ed1",
+   "seconds": 2.3,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "476.15.7.a",
+   "n": 476,
+   "k": 15,
+   "N": 51,
+   "columns_sha256": "f468e6628d85c1a3d67ec29f9a388fefb5bbb8ce39c2f4057ba24cce0de75829",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    1,
+    10,
+    107,
+    154,
+    176,
+    217
+   ],
+   "input_sha256": "fe320338b3d0bb8816b942bbe050fdf1b96024614212f256f349d2a17ea94a3c",
+   "seconds": 28.0,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "476.16.7.a",
+   "n": 476,
+   "k": 16,
+   "N": 52,
+   "columns_sha256": "feea8f7e82f399922d971d72db2877131871b5aed1a330374e87ebc6babf2df3",
+   "lower_bound": 7,
+   "witness": [
+    92,
+    115,
+    166,
+    294,
+    366,
+    392,
+    406
+   ],
+   "input_sha256": "c6ce148b2badfd3b6fddd7b8277079fd145b2b8993a9a3e7cfe69e381756e530",
+   "seconds": 30.7,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "511.85.7.a",
+   "n": 511,
+   "k": 85,
+   "N": 130,
+   "columns_sha256": "91de768373cac43ea9755b7026c162c343e44720734b5b0817a443e39c98e4a9",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    1,
+    3,
+    130,
+    235,
+    261,
+    420
+   ],
+   "input_sha256": "dd2d48993097efbf6f6cf6737dd63a7168e66b99639d107ab69b577385c87e9a",
+   "seconds": 8.0,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "511.9.7.a",
+   "n": 511,
+   "k": 9,
+   "N": 36,
+   "columns_sha256": "541703d1e7582ccade63925c5bfd569673f0c2a28a82866c1aabd69960f8146b",
+   "lower_bound": 7,
+   "witness": [
+    34,
+    149,
+    303,
+    331,
+    365,
+    369,
+    381
+   ],
+   "input_sha256": "8cc17ed84ce50c6a9c19067faab2ab9c5e19858a79cadf212676048b22311877",
+   "seconds": 74.2,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "512.39.8.a",
+   "n": 512,
+   "k": 39,
+   "N": 85,
+   "columns_sha256": "18b286cb2cb00a88cadbffbd0957771f657ab73cd6fee494ec1e468c48665b80",
+   "lower_bound": 8,
+   "witness": [
+    5,
+    142,
+    188,
+    213,
+    243,
+    382,
+    416,
+    463
+   ],
+   "input_sha256": "bc3c55be69f5c04a9df0f025939a30b8f220a00e4351c2dc295028d268b03115",
+   "seconds": 4.4,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "512.84.8.a",
+   "n": 512,
+   "k": 84,
+   "N": 130,
+   "columns_sha256": "add2ab66114569269379d8ebc9781df356afdb3051c603c9699aced885b4d941",
+   "lower_bound": 8,
+   "witness": [
+    127,
+    147,
+    200,
+    220,
+    411,
+    421,
+    498,
+    503
+   ],
+   "input_sha256": "d677defb94f1032581cf8e34a87a6f1facfd44b182f481cbe9f31c8485b058ea",
+   "seconds": 4.2,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "518.20.7.a",
+   "n": 518,
+   "k": 20,
+   "N": 56,
+   "columns_sha256": "78a3a051155680766c6a2ac5f6d5df5615d7f4be8245beb3c64411ff5e06e304",
+   "lower_bound": 7,
+   "witness": [
+    4,
+    65,
+    213,
+    334,
+    434,
+    458,
+    504
+   ],
+   "input_sha256": "41e3ee08f2da68943fe9a3e209111ea8f14a4d27051e82e777a7c080cf139ab8",
+   "seconds": 34.5,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "540.46.7.a",
+   "n": 540,
+   "k": 46,
+   "N": 89,
+   "columns_sha256": "039b36d713d08604dfbb545d87a679a813ef339bf883d2633166de05a2ca937c",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    57,
+    100,
+    104,
+    153,
+    323,
+    454
+   ],
+   "input_sha256": "4543ab2447730078a1e511d8b3553369826443fc86e22a877da134f27989d27b",
+   "seconds": 61.0,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "541.45.7.a",
+   "n": 541,
+   "k": 45,
+   "N": 89,
+   "columns_sha256": "272d90247c8d56b45b616d82eb2b93088feec15334e5bd19969884260325ff19",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    35,
+    226,
+    259,
+    317,
+    496,
+    540
+   ],
+   "input_sha256": "1f8f24722406e38b7235eebd509b067eadab8939ffd5fcd6bc39d1233f134216",
+   "seconds": 64.4,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "554.32.7.a",
+   "n": 554,
+   "k": 32,
+   "N": 77,
+   "columns_sha256": "13408c185ea7c78f3ee8fc58f65b282a74f62006eaa1068f2e69cd12885a5819",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    1,
+    161,
+    233,
+    293,
+    462,
+    513
+   ],
+   "input_sha256": "41de8be0bba4ab19cf31afc2a9a60685dbdda5fc85d6085f5cc25467b2b37b36",
+   "seconds": 72.7,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "560.24.7.a",
+   "n": 560,
+   "k": 24,
+   "N": 60,
+   "columns_sha256": "fa2493b6eefb0d7b03e9144b0bc99451339806d53dc1457dc85a29df888d277f",
+   "lower_bound": 7,
+   "witness": [
+    262,
+    305,
+    356,
+    358,
+    476,
+    490,
+    512
+   ],
+   "input_sha256": "857ab9fda0e90eac3a767b1a8ccf59e7b677ac4e7c82ffa8048e8952b0d6adf6",
+   "seconds": 61.5,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "602.28.7.a",
+   "n": 602,
+   "k": 28,
+   "N": 64,
+   "columns_sha256": "9bdd82ec5c65e9e09ce4040105a989d12e72473537b8ef8bcb9ee2aa58ceafca",
+   "lower_bound": 7,
+   "witness": [
+    34,
+    94,
+    183,
+    216,
+    518,
+    532,
+    546
+   ],
+   "input_sha256": "060ae47d0600dd6e9b8bbf76f122e9e9006379b50a99ca8b3d4e03809bcaae2a",
+   "seconds": 87.4,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "644.32.7.a",
+   "n": 644,
+   "k": 32,
+   "N": 68,
+   "columns_sha256": "89edaf6f485bfbc0df55d9fb48a8cc95be68a22e33dde16e3904997bd0dc53f4",
+   "lower_bound": 7,
+   "witness": [
+    119,
+    193,
+    402,
+    424,
+    560,
+    574,
+    593
+   ],
+   "input_sha256": "ab35e90295045a6bc2ff9e2cb1d6966e0d44ad83845f669ac12c3ea8289ad5a6",
+   "seconds": 141.6,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "686.36.7.a",
+   "n": 686,
+   "k": 36,
+   "N": 72,
+   "columns_sha256": "f734027384c7dffe079d424aacd52822abeef67f30e11acd401e70da3b139840",
+   "lower_bound": 7,
+   "witness": [
+    66,
+    76,
+    254,
+    458,
+    602,
+    616,
+    632
+   ],
+   "input_sha256": "f621cbdacc0b53ff36c43084b1f6948456300d97af8f485dc7e4b06a9d772fa5",
+   "seconds": 195.1,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "728.40.7.a",
+   "n": 728,
+   "k": 40,
+   "N": 76,
+   "columns_sha256": "1bdfe7b1779567c5c6986bf75e118d91c558e9854dd85c832b5d715f3f5c0dcb",
+   "lower_bound": 7,
+   "witness": [
+    106,
+    392,
+    445,
+    495,
+    644,
+    658,
+    682
+   ],
+   "input_sha256": "379d41487b72bf04b7ea994dae309cb4cf98af1071dc938b995b2cf38c186420",
+   "seconds": 314.8,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "768.126.8.a",
+   "n": 768,
+   "k": 126,
+   "N": 188,
+   "columns_sha256": "821e435189e5f323bf58a1d2cdc72f5dd06d7e6675993366fa6904c2bb59804e",
+   "lower_bound": 8,
+   "witness": [
+    0,
+    24,
+    48,
+    72,
+    96,
+    120,
+    144,
+    168
+   ],
+   "input_sha256": "7dba574d9d27a8c21f578707e43c7369267ff58f735416396792d841d3b70116",
+   "seconds": 6.8,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "927.46.7.a",
+   "n": 927,
+   "k": 46,
+   "N": 125,
+   "columns_sha256": "d0f7b69de3050e1e6bd4150c389b359c18be84c51194c9996c3c278f0f943875",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    11,
+    259,
+    318,
+    645,
+    659,
+    841
+   ],
+   "input_sha256": "6d323e7bcb955d6fccaa62496227e4efc669e46ed15eb339c549529edd88ef3b",
+   "seconds": 173.1,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "928.62.7.a",
+   "n": 928,
+   "k": 62,
+   "N": 142,
+   "columns_sha256": "6e8369ddc56e3b745876bfecbc95ab7efb1b407a681ee3e5740b74ea1a1f331a",
+   "lower_bound": 7,
+   "witness": [
+    0,
+    4,
+    88,
+    313,
+    561,
+    589,
+    640
+   ],
+   "input_sha256": "f8a99999082bc944d42db65fc4d8ecc7b269fad2b0b211a329d9be51e570562b",
+   "seconds": 160.6,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "930.94.7.a",
+   "n": 930,
+   "k": 94,
+   "N": 176,
+   "columns_sha256": "9838ec3857c3a5b34c4353baa1a6005fb11408a3c8c2bfd7eb37bbb2a512ac4e",
+   "lower_bound": 7,
+   "witness": [
+    291,
+    301,
+    345,
+    490,
+    679,
+    786,
+    888
+   ],
+   "input_sha256": "71bf2928a1d75e45b99df526de40ca7eb32cee7f9e62bb381bfe3af01406daed",
+   "seconds": 108.7,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "931.93.7.a",
+   "n": 931,
+   "k": 93,
+   "N": 176,
+   "columns_sha256": "e5496ed6eb7200d463e2f0b66a9c7d362f580f0ce0e2f6e41ec89369eaf1d7c5",
+   "lower_bound": 7,
+   "witness": [
+    223,
+    230,
+    412,
+    547,
+    600,
+    730,
+    835
+   ],
+   "input_sha256": "e063eb4339c1ab60010e1afc8fa7fc4e16a6cff4a6cdb08ffadacc703016d970",
+   "seconds": 417.0,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "932.92.7.a",
+   "n": 932,
+   "k": 92,
+   "N": 176,
+   "columns_sha256": "8a053282356e2747f8849240f45cdd9a38fc7784347d9b216034b16d04f56006",
+   "lower_bound": 7,
+   "witness": [
+    302,
+    355,
+    395,
+    625,
+    766,
+    769,
+    898
+   ],
+   "input_sha256": "95dfca3bfdd6476e2ec5630b877031a3178e2af3d4c058253eb93b3f8de20fc8",
+   "seconds": 178.6,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "933.91.7.a",
+   "n": 933,
+   "k": 91,
+   "N": 176,
+   "columns_sha256": "bc7e36767197f207938fb040bb9d8ef59b2d119f2de66f6a00a7ed9ebdd87e36",
+   "lower_bound": 7,
+   "witness": [
+    14,
+    205,
+    256,
+    334,
+    488,
+    631,
+    780
+   ],
+   "input_sha256": "05ea2c66219f49a2c384289ca2f0252c8f4062567dd529cbd6d8f8c629985ccc",
+   "seconds": 418.7,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "1675.373.4.a",
+   "n": 1675,
+   "k": 373,
+   "N": 397,
+   "columns_sha256": "7d4b1f52e551fc2abd510f7f846cec762e67b5bb3f20aa20337fe6b70229d5d4",
+   "lower_bound": 4,
+   "witness": [
+    0,
+    3,
+    31,
+    890
+   ],
+   "input_sha256": "1d57b4b2f7dc0d0e0be50d541fa3f9411c8d7bfc5353e8a61160477a085b386c",
+   "seconds": 1.0,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "1676.372.4.a",
+   "n": 1676,
+   "k": 372,
+   "N": 397,
+   "columns_sha256": "a859d397da1ad62d99187ec7617ca6eb70a53ff8d63cb07e35c667c50510cd5a",
+   "lower_bound": 4,
+   "witness": [
+    0,
+    52,
+    808,
+    1097
+   ],
+   "input_sha256": "6421bf2ac49109d074dfa5cb942d7eb3d20fdbb7a826a86b7baeed72be4f0fa5",
+   "seconds": 0.6,
+   "date": "2026-12-14"
+  },
+  {
+   "label": "1683.365.4.a",
+   "n": 1683,
+   "k": 365,
+   "N": 397,
+   "columns_sha256": "d14ce9216b434dc38e129cf586c028dc7ad8acec71137828fc37c142429d54ac",
+   "lower_bound": 4,
+   "witness": [
+    1,
+    7,
+    8,
+    863
+   ],
+   "input_sha256": "88c79a20b6dbe2197da89df31a0ba9ea1bb55e95abd67fbce8c30b2ec67ff679",
+   "seconds": 0.6,
+   "date": "2026-12-14"
+  }
+ ]
+}

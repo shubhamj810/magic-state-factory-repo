@@ -2323,26 +2323,26 @@ entries are under [References](#references).
 | 2174 | `260.12.5.a` | `[[260,12,5]]` | sweep | — | 32 | `0+1+2+3+4+5+6+7+8+9+10+11` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2175 | `270.9.6.a` | `[[270,9,6]]` | sweep | — | 34 | `0+1+2+3+4+5+6+7+8` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2176 | `280.6.7.a` | `[[280,6,7]]` | sweep | — | 36 | `0+1+2+3+4+5` | 6 | 1 | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2177 | `290.3.8.a` | `[[290,3,8]]` | theorem | 8 | 38 | `0+1+2` | 3 | 1 | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2177 | `290.3.8.a` | `[[290,3,8]]` | theorem and exhaustive search | 8 | 38 | `0+1+2` | 3 | 1 | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2178 | `308.16.4.a` | `[[308,16,4]]` | sweep | — | 34 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2179 | `350.20.4.a` | `[[350,20,4]]` | sweep | — | 38 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2180 | `364.16.5.a` | `[[364,16,5]]` | sweep | — | 40 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2181 | `378.12.6.a` | `[[378,12,6]]` | sweep | — | 42 | `0+1+2+3+4+5+6+7+8+9+10+11` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2182 | `392.8.7.a` | `[[392,8,7]]` | theorem | 7 | 44 | `0+1+2+3+4+5+6+7` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2182 | `392.8.7.a` | `[[392,8,7]]` | theorem and exhaustive search | 7 | 44 | `0+1+2+3+4+5+6+7` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2183 | `392.24.4.a` | `[[392,24,4]]` | sweep | — | 42 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2184 | `406.4.8.a` | `[[406,4,8]]` | theorem | 8 | 46 | `0+1+2+3` | 4 | 1 | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2184 | `406.4.8.a` | `[[406,4,8]]` | theorem and exhaustive search | 8 | 46 | `0+1+2+3` | 4 | 1 | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2185 | `406.20.5.a` | `[[406,20,5]]` | sweep | — | 44 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2186 | `413.99.3.a` | `[[413,99,3]]` | sweep | — | 115 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | T-powers | AI search | AI search: four-block distance-3 factories | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2187 | `414.98.3.a` | `[[414,98,3]]` | sweep | — | 115 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | T-powers | AI search | AI search: four-block distance-3 factories | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2188 | `415.97.3.a` | `[[415,97,3]]` | sweep | — | 115 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | T-powers | AI search | AI search: four-block distance-3 factories | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2189 | `416.96.3.a` | `[[416,96,3]]` | sweep | — | 115 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | T-powers | AI search | AI search: four-block distance-3 factories | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2190 | `420.16.6.a` | `[[420,16,6]]` | sweep | — | 46 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2191 | `434.12.7.a` | `[[434,12,7]]` | theorem | 7 | 48 | `0+1+2+3+4+5+6+7+8+9+10+11` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2191 | `434.12.7.a` | `[[434,12,7]]` | theorem and exhaustive search | 7 | 48 | `0+1+2+3+4+5+6+7+8+9+10+11` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2192 | `448.8.8.a` | `[[448,8,8]]` | theorem | 8 | 50 | `0+1+2+3+4+5+6+7` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2193 | `448.24.5.a` | `[[448,24,5]]` | sweep | — | 48 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2194 | `462.4.9.a` | `[[462,4,9]]` | theorem | 9 | 52 | `0+1+2+3` | 4 | 1 | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2195 | `462.20.6.a` | `[[462,20,6]]` | sweep | — | 50 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2196 | `476.16.7.a` | `[[476,16,7]]` | theorem | 7 | 52 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2196 | `476.16.7.a` | `[[476,16,7]]` | theorem and exhaustive search | 7 | 52 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2197 | `479.33.5.a` | `[[479,33,5]]` | sweep | — | 101 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | T-powers | AI search | AI search: punctured weighted Reed-Muller parents | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2198 | `480.32.6.a` | `[[480,32,6]]` | sweep | — | 101 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | T-powers | AI search | AI search: punctured weighted Reed-Muller parents | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2199 | `490.12.8.a` | `[[490,12,8]]` | theorem | 8 | 54 | `0+1+2+3+4+5+6+7+8+9+10+11` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
@@ -2351,20 +2351,20 @@ entries are under [References](#references).
 | 2202 | `504.8.9.a` | `[[504,8,9]]` | theorem | 9 | 56 | `0+1+2+3+4+5+6+7` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2203 | `504.24.6.a` | `[[504,24,6]]` | sweep | — | 54 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2204 | `518.4.10.a` | `[[518,4,10]]` | theorem | 10 | 58 | `0+1+2+3` | 4 | 1 | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2205 | `518.20.7.a` | `[[518,20,7]]` | theorem | 7 | 56 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2205 | `518.20.7.a` | `[[518,20,7]]` | theorem and exhaustive search | 7 | 56 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2206 | `532.16.8.a` | `[[532,16,8]]` | theorem | 8 | 58 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2207 | `532.32.5.a` | `[[532,32,5]]` | sweep | — | 56 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2208 | `546.12.9.a` | `[[546,12,9]]` | theorem | 9 | 60 | `0+1+2+3+4+5+6+7+8+9+10+11` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2209 | `546.28.6.a` | `[[546,28,6]]` | sweep | — | 58 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2210 | `560.8.10.a` | `[[560,8,10]]` | theorem | 10 | 62 | `0+1+2+3+4+5+6+7` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2211 | `560.24.7.a` | `[[560,24,7]]` | theorem | 7 | 60 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2211 | `560.24.7.a` | `[[560,24,7]]` | theorem and exhaustive search | 7 | 60 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2212 | `574.4.11.a` | `[[574,4,11]]` | theorem | 11 | 64 | `0+1+2+3` | 4 | 1 | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2213 | `574.20.8.a` | `[[574,20,8]]` | theorem | 8 | 62 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2214 | `574.36.5.a` | `[[574,36,5]]` | sweep | — | 60 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2215 | `588.16.9.a` | `[[588,16,9]]` | theorem | 9 | 64 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2216 | `588.32.6.a` | `[[588,32,6]]` | sweep | — | 62 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2217 | `602.12.10.a` | `[[602,12,10]]` | theorem | 10 | 66 | `0+1+2+3+4+5+6+7+8+9+10+11` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2218 | `602.28.7.a` | `[[602,28,7]]` | theorem | 7 | 64 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2218 | `602.28.7.a` | `[[602,28,7]]` | theorem and exhaustive search | 7 | 64 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2219 | `616.8.11.a` | `[[616,8,11]]` | theorem | 11 | 68 | `0+1+2+3+4+5+6+7` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2220 | `616.24.8.a` | `[[616,24,8]]` | theorem | 8 | 66 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2221 | `616.40.5.a` | `[[616,40,5]]` | sweep | — | 64 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
@@ -2372,7 +2372,7 @@ entries are under [References](#references).
 | 2223 | `630.20.9.a` | `[[630,20,9]]` | theorem | 9 | 68 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2224 | `630.36.6.a` | `[[630,36,6]]` | sweep | — | 66 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2225 | `644.16.10.a` | `[[644,16,10]]` | theorem | 10 | 70 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2226 | `644.32.7.a` | `[[644,32,7]]` | theorem | 7 | 68 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2226 | `644.32.7.a` | `[[644,32,7]]` | theorem and exhaustive search | 7 | 68 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2227 | `658.12.11.a` | `[[658,12,11]]` | theorem | 11 | 72 | `0+1+2+3+4+5+6+7+8+9+10+11` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2228 | `658.28.8.a` | `[[658,28,8]]` | theorem | 8 | 70 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2229 | `658.44.5.a` | `[[658,44,5]]` | sweep | — | 68 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
@@ -2381,7 +2381,7 @@ entries are under [References](#references).
 | 2232 | `672.40.6.a` | `[[672,40,6]]` | sweep | — | 70 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2233 | `686.4.13.a` | `[[686,4,13]]` | theorem | 13 | 76 | `0+1+2+3` | 4 | 1 | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2234 | `686.20.10.a` | `[[686,20,10]]` | theorem | 10 | 74 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2235 | `686.36.7.a` | `[[686,36,7]]` | theorem | 7 | 72 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2235 | `686.36.7.a` | `[[686,36,7]]` | theorem and exhaustive search | 7 | 72 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2236 | `700.16.11.a` | `[[700,16,11]]` | theorem | 11 | 76 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2237 | `700.32.8.a` | `[[700,32,8]]` | theorem | 8 | 74 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2238 | `700.48.5.a` | `[[700,48,5]]` | sweep | — | 72 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
@@ -2391,7 +2391,7 @@ entries are under [References](#references).
 | 2242 | `727.201.3.a` | `[[727,201,3]]` | sweep | — | 213 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | T-powers | AI search | AI search (gamma frontier): from Wills parent codes | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2243 | `728.8.13.a` | `[[728,8,13]]` | theorem | 13 | 80 | `0+1+2+3+4+5+6+7` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2244 | `728.24.10.a` | `[[728,24,10]]` | theorem | 10 | 78 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
-| 2245 | `728.40.7.a` | `[[728,40,7]]` | theorem | 7 | 76 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
+| 2245 | `728.40.7.a` | `[[728,40,7]]` | theorem and exhaustive search | 7 | 76 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2246 | `742.4.14.a` | `[[742,4,14]]` | theorem | 14 | 82 | `0+1+2+3` | 4 | 1 | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2247 | `742.20.11.a` | `[[742,20,11]]` | theorem | 11 | 80 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | S, CZ | AI search | AI search (gamma frontier): San-José GRS construction | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
 | 2248 | `750.210.3.a` | `[[750,210,3]]` | sweep | — | 221 | `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15…` | — | — | T-powers | AI search | AI search (gamma frontier): from Wills parent codes | [Jain et al. (2026)](https://arxiv.org/abs/2610.06535) |
@@ -25821,7 +25821,7 @@ SHA-256 of those columns.
 - distance: exactly 8, witnessed by the fault on columns [0, 2, 4, 17, 40, 149, 163, 165]
 - the lower bound `d >= 8` is certified (exhaustive search); the sweep here proves `d >= 7`
 - leading error coefficient: `A_8 = 68229` accepted harmful faults of weight 8
-- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the lead's numpy census (research/search2/lead/npcensus.py), run on the same columns, finds the same accepted counts at every weight 1 to 7 and no harmful set; the research's mitml and tropidist (threshold 7 exhausted) agree; a fault of weight 8 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the lead's numpy census (research/search2/lead/npcensus.py), run on the same columns, finds the same accepted counts at every weight 1 to 7 and no harmful set; the research's mitml and tropidist (threshold 7 exhausted) agree; a fault of weight 8 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 176.1.8.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: none
 - discovery: AI search
 - regime: AI search: descent from catalogue rows — a circuit derived from a catalogue row or a row of the catalogue's own searches by shortening and output restriction, found by the catalogue's second-round descent search (7 November 2026); a verified witness, not a maximum
@@ -28459,7 +28459,7 @@ SHA-256 of those columns.
 - distance: exactly 8, witnessed by the fault on columns [0, 3, 31, 100, 109, 140, 156, 176]
 - the lower bound `d >= 8` is certified (exhaustive search); the sweep here proves `d >= 7`
 - leading error coefficient: `A_8 = 642` accepted harmful faults of weight 8
-- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the research's mitml sweeps agree, and the research's tropidist (threshold 7 exhausted, 8 found) agrees; every harmful fault of this row is harmful in its parent (222.2.8.a), whose d is 8; a fault of weight 8 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the research's mitml sweeps agree, and the research's tropidist (threshold 7 exhausted, 8 found) agrees; every harmful fault of this row is harmful in its parent (222.2.8.a), whose d is 8; a fault of weight 8 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 221.2.8.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`
 - or no correction at all, with rotations run as `T³` on columns 5, 12, 14, 17, 19, 20, 22, 28, 29, 34, 43, 71 and 76 more; `T⁵` on columns 3, 9, 10, 11, 21, 23, 27, 32, 33; `T†` on columns 0, 2, 4, 6, 13, 16, `T` on the rest
 - discovery: AI search
@@ -28494,7 +28494,7 @@ SHA-256 of those columns.
 - distance: exactly 8, witnessed by the fault on columns [0, 2, 34, 37, 44, 78, 120, 214]
 - the lower bound `d >= 8` is certified (exhaustive search); the sweep here proves `d >= 7`
 - leading error coefficient: `A_8 = 223` accepted harmful faults of weight 8
-- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the research's mitml and tropidist at threshold 7 agree; a fault of weight 8 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the research's mitml and tropidist at threshold 7 agree; a fault of weight 8 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 222.2.8.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -30318,7 +30318,7 @@ SHA-256 of those columns.
 - distance: exactly 8, witnessed by the fault on columns [0, 2, 4, 5, 9, 29, 56, 182]
 - the lower bound `d >= 8` is certified (exhaustive search); the sweep here proves `d >= 7`
 - leading error coefficient: `A_8 = 27393120` accepted harmful faults of weight 8
-- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 8 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 8 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 256.20.8.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `CZ on (0,13)`, `CZ on (0,14)`, `CZ on (0,15)`, `CZ on (0,17)`, `CZ on (0,18)`, `CZ on (0,19)`, `CZ on (1,14)`, `CZ on (1,15)`, `CZ on (1,18)`, `CZ on (1,19)`, `CZ on (2,8)`, `CZ on (2,15)` and 17 more (0 single-wire, 29 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -30606,7 +30606,7 @@ SHA-256 of those columns.
 - distance: exactly 10, witnessed by the fault on columns [3, 4, 95, 96, 99, 117, 135, 245, 259, 264]
 - the lower bound `d >= 10` is certified (exhaustive search); the sweep here proves `d >= 7`
 - leading error coefficient: `A_10 = 3206763` accepted harmful faults of weight 10
-- certified distance: `d = 10`, from mitml, run in this repository on the stored columns: weights 1 to 9 with no harmful fault (certificates/round1/); the doubling theorem of Jain and Albert (arXiv:2408.12752, Sec. III), generalised to k outputs in research/search2/s3-d7/REPORT.md, section 2.1, gives d >= min(11, 8 + 2) = 10; the research's mitml sweeps (weights 1 to 9), tropidist (threshold 9 exhausted) and the lead's numpy census (research/search2/lead/npcensus.py, weights 1 to 6) agree; a fault of weight 10 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 10`, from mitml, run in this repository on the stored columns: weights 1 to 9 with no harmful fault (certificates/round1/); the doubling theorem of Jain and Albert (arXiv:2408.12752, Sec. III), generalised to k outputs in research/search2/s3-d7/REPORT.md, section 2.1, gives d >= min(11, 8 + 2) = 10; the research's mitml sweeps (weights 1 to 9), tropidist (threshold 9 exhausted) and the lead's numpy census (research/search2/lead/npcensus.py, weights 1 to 6) agree; a fault of weight 10 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 10 (certificates/qedist/certificates.json, record 270.1.10.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -31957,7 +31957,7 @@ SHA-256 of those columns.
 - distance: exactly 9, witnessed by the fault on columns [0, 1, 2, 6, 13, 14, 95, 96, 149]
 - the lower bound `d >= 9` is certified (exhaustive search); the sweep here proves `d >= 7`
 - leading error coefficient: `A_9 = 4288272` accepted harmful faults of weight 9
-- certified distance: `d = 9`, from mitml, run in this repository on the stored columns: weights 1 to 8 with no harmful fault (certificates/round1/); the doubling theorem of Jain and Albert (arXiv:2408.12752, Sec. III), generalised to k outputs in research/search2/s3-d7/REPORT.md, section 2.1, gives d >= min(9, 7 + 2) = 9; the research's mitml sweeps (weights 1 to 9), tropidist (threshold 8 exhausted, 9 found) and the lead's numpy census (research/search2/lead/npcensus.py, weights 1 to 6) agree; a fault of weight 9 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 9`, from mitml, run in this repository on the stored columns: weights 1 to 8 with no harmful fault (certificates/round1/); the doubling theorem of Jain and Albert (arXiv:2408.12752, Sec. III), generalised to k outputs in research/search2/s3-d7/REPORT.md, section 2.1, gives d >= min(9, 7 + 2) = 9; the research's mitml sweeps (weights 1 to 9), tropidist (threshold 8 exhausted, 9 found) and the lead's numpy census (research/search2/lead/npcensus.py, weights 1 to 6) agree; a fault of weight 9 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 9 (certificates/qedist/certificates.json, record 318.2.9.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 65`, `Z on 66`, `S† on 68`, `S† on 69`, `Z on 71`, `Z on 72`, `Z on 73`, `Z on 74`, `Z on 75`, `Z on 76`, `Z on 77`, `CZ on (65,68)` and 15 more (11 single-wire, 16 CZ in all)
 - or no correction at all, with rotations run as `T³` on columns 235, 242, 243, 246, 250, 251, 255, 256, 259, 260, 261, 262 and 10 more; `T⁵` on columns 1, 2, `T` on the rest
 - discovery: AI search
@@ -32422,7 +32422,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [0, 4, 12, 114, 171, 180, 331]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 578` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist at threshold 6 agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist at threshold 6 agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 333.9.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 45`
 - or no correction at all, with rotations run as `T³` on columns 3, 7, 8, 9, 10, 11, 14, 18, 20, 25, 34, 42 and 113 more; `T⁵` on columns 0, 12, 16, 17, 19, 21, 24, 26, 27, 28, 32, 33 and 2 more; `T†` on columns 2, 4, 6, 13, 23, 29, 31, 35, 37, 38, 45, `T` on the rest
 - discovery: AI search
@@ -32648,7 +32648,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [0, 1, 2, 10, 16, 19, 22]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 1705` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml sweeps agree, and the research's tropidist (threshold 6 exhausted, 7 found) agrees; every harmful fault of this row is harmful in its parent (341.11.7.a), whose d is 7; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml sweeps agree, and the research's tropidist (threshold 6 exhausted, 7 found) agrees; every harmful fault of this row is harmful in its parent (341.11.7.a), whose d is 7; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 341.10.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -32667,7 +32667,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [0, 11, 22, 110, 143, 154, 286]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 1705` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 341.11.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -32973,7 +32973,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [0, 1, 3, 5, 12, 20, 26]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 877306` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the lead's numpy census (research/search2/lead/npcensus.py), run on the same columns, finds no harmful set through weight 6; the research's mitml sweeps and tropidist (threshold 6 exhausted, 7 found) agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the lead's numpy census (research/search2/lead/npcensus.py), run on the same columns, finds no harmful set through weight 6; the research's mitml sweeps and tropidist (threshold 6 exhausted, 7 found) agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 348.22.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `Z on 1`, `S on 2`, `S on 4`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 12`, `S on 14`, `S on 15`, `S on 16` and 364 more (28 single-wire, 348 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -33497,7 +33497,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [0, 6, 9, 12, 197, 336, 360]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 416` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist at threshold 6 agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist at threshold 6 agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 371.11.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 49`
 - or no correction at all, with rotations run as `T³` on columns 4, 8, 16, 21, 22, 24, 25, 31, 34, 43, 49, 91 and 143 more; `T⁵` on columns 0, 2, 13, 20, 23, 29, 32, 35, 38, 41; `T†` on columns 1, 5, 6, 7, 11, 12, 14, 17, 18, 19, 26, 28 and 7 more, `T` on the rest
 - discovery: AI search
@@ -33891,7 +33891,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [0, 4, 28, 43, 79, 254, 301]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 195834` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 381.24.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 15`, `S on 16`, `CZ on (0,15)`, `CZ on (0,16)`
 - or no correction at all, with rotations run as `T³` on columns 6, 7, 10, 12, 15, 16, 19, 20, 22, 24, 28, 29 and 152 more; `T⁵` on columns 4, 5, 8, 9, 21, 25, 35, 38, 39, 40, 43, 44 and 2 more; `T†` on columns 0, 2, 11, 13, 23, 27, 31, 33, 34, 36, 41, 42 and 6 more, `T` on the rest
 - discovery: AI search
@@ -33944,7 +33944,7 @@ SHA-256 of those columns.
 - distance: exactly 8, witnessed by the fault on columns [0, 3, 4, 59, 125, 142, 206, 249]
 - the lower bound `d >= 8` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_8 = 3554730` accepted harmful faults of weight 8
-- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 8 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 8 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 382.21.8.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 56`
 - or no correction at all, with rotations run as `T³` on column 381, `T` on the rest
 - discovery: AI search
@@ -35086,7 +35086,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [0, 2, 40, 52, 118, 141, 164]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 1877` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the lead's numpy census (research/search2/lead/npcensus.py), run on the same columns, finds no harmful set through weight 6; the research's mitml sweeps and tropidist (threshold 6 exhausted, 7 found) agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the lead's numpy census (research/search2/lead/npcensus.py), run on the same columns, finds no harmful set through weight 6; the research's mitml sweeps and tropidist (threshold 6 exhausted, 7 found) agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 432.14.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `Z on 7`, `S on 8`, `S on 9`, `Z on 10`, `Z on 11` and 251 more (32 single-wire, 231 CZ in all)
 - or no correction at all, with rotations run as `T³` on columns 2, 3, 4, 21, 26, 27, 30, 31, 32, 35, 38, 66 and 151 more; `T⁵` on columns 6, 8, 11, 16, 19, 25, 28, 187, 189, 190, 193, 197 and 7 more; `T†` on columns 0, 1, 5, 7, 9, 12, 13, 15, 17, 18, 22, 29 and 10 more, `T` on the rest
 - discovery: AI search
@@ -35430,7 +35430,7 @@ SHA-256 of those columns.
 - distance: exactly 9, witnessed by the fault on columns [0, 4, 7, 17, 35, 36, 131, 156, 269]
 - the lower bound `d >= 9` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_9 = 2352334` accepted harmful faults of weight 9
-- certified distance: `d = 9`, from mitml, run in this repository on the stored columns: weights 1 to 8 with no harmful fault (certificates/round1/); the doubling theorem of Jain and Albert (arXiv:2408.12752, Sec. III), generalised to k outputs in research/search2/s3-d7/REPORT.md, section 2.1, gives d >= min(9, 7 + 2) = 9; the research's mitml sweeps (weights 1 to 9), tropidist (threshold 8 exhausted, 9 found) and the lead's numpy census (research/search2/lead/npcensus.py, weights 1 to 6) agree; a fault of weight 9 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 9`, from mitml, run in this repository on the stored columns: weights 1 to 8 with no harmful fault (certificates/round1/); the doubling theorem of Jain and Albert (arXiv:2408.12752, Sec. III), generalised to k outputs in research/search2/s3-d7/REPORT.md, section 2.1, gives d >= min(9, 7 + 2) = 9; the research's mitml sweeps (weights 1 to 9), tropidist (threshold 8 exhausted, 9 found) and the lead's numpy census (research/search2/lead/npcensus.py, weights 1 to 6) agree; a fault of weight 9 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 9 (certificates/qedist/certificates.json, record 451.3.9.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `Z on 1`, `S on 2`, `Z on 67`, `S on 68`, `S† on 69`, `Z on 70`, `Z on 71`, `Z on 72`, `Z on 73`, `S on 74`, `S† on 75` and 331 more (35 single-wire, 308 CZ in all)
 - or no correction at all, with rotations run as `T³` on columns 3, 7, 13, 14, 20, 28, 134, 138, 145, 152, 156, 157 and 54 more; `T⁵` on columns 0, 1, 2, 8, 9, 10, 11, 12, 22, 116, 118, 122 and 2 more; `T†` on columns 15, 16, 143, 147, 149, 246, `T` on the rest
 - discovery: AI search
@@ -35532,7 +35532,7 @@ SHA-256 of those columns.
 - distance: exactly 9, witnessed by the fault on columns [0, 1, 3, 5, 29, 49, 66, 74, 76]
 - the lower bound `d >= 9` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_9 = 2356352` accepted harmful faults of weight 9
-- certified distance: `d = 9`, from mitml, run in this repository on the stored columns: weights 1 to 8 with no harmful fault (certificates/round1/); the doubling theorem of Jain and Albert (arXiv:2408.12752, Sec. III), generalised to k outputs in research/search2/s3-d7/REPORT.md, section 2.1, gives d >= min(9, 7 + 2) = 9; the research's mitml sweeps (weights 1 to 8), tropidist (threshold 8 exhausted, 9 found) and the lead's numpy census (research/search2/lead/npcensus.py, weights 1 to 6) agree; a fault of weight 9 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 9`, from mitml, run in this repository on the stored columns: weights 1 to 8 with no harmful fault (certificates/round1/); the doubling theorem of Jain and Albert (arXiv:2408.12752, Sec. III), generalised to k outputs in research/search2/s3-d7/REPORT.md, section 2.1, gives d >= min(9, 7 + 2) = 9; the research's mitml sweeps (weights 1 to 8), tropidist (threshold 8 exhausted, 9 found) and the lead's numpy census (research/search2/lead/npcensus.py, weights 1 to 6) agree; a fault of weight 9 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 9 (certificates/qedist/certificates.json, record 459.2.9.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `Z on 1`, `S on 77`, `S on 78`, `S on 79`, `S† on 82`, `S† on 83`, `S† on 84`, `Z on 85`, `Z on 88`, `Z on 93`, `Z on 97` and 159 more (14 single-wire, 157 CZ in all)
 - or no correction at all, with rotations run as `T³` on columns 24, 38, 39, 43, 49, 50, 53, 54, 56, 57, 60, 61 and 77 more; `T⁵` on columns 1, 2, 82, 83, 90, 91; `T†` on columns 99, 106, 110, 116, `T` on the rest
 - discovery: AI search
@@ -35687,7 +35687,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [0, 1, 92, 131, 153, 176, 466]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 833477` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the lead's numpy census (research/search2/lead/npcensus.py), run on the same columns, finds no harmful set through weight 6; the research's mitml sweeps and tropidist (threshold 6 exhausted, 7 found) agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the lead's numpy census (research/search2/lead/npcensus.py), run on the same columns, finds no harmful set through weight 6; the research's mitml sweeps and tropidist (threshold 6 exhausted, 7 found) agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 470.28.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `Z on 7`, `S on 9`, `S on 11`, `S on 12`, `S on 13` and 280 more (30 single-wire, 262 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -35775,7 +35775,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [0, 1, 10, 107, 154, 176, 217]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 8976` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml sweeps agree, and the research's tropidist (threshold 6 exhausted, 7 found) agrees; every harmful fault of this row is harmful in its parent (476.16.7.a), whose d is 7; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml sweeps agree, and the research's tropidist (threshold 6 exhausted, 7 found) agrees; every harmful fault of this row is harmful in its parent (476.16.7.a), whose d is 7; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 476.15.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S† on 2`, `S on 4`, `S† on 5`, `S on 7`, `S† on 10`, `S on 12`, `S† on 13`, `S† on 15`, `S on 16`, `S on 17`, `S on 18` and 658 more (36 single-wire, 634 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -36547,7 +36547,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [34, 149, 303, 331, 365, 369, 381]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`; formerly `511.9.6.a`
 - leading error coefficient: `A_7 = 13271112` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 7, a lower bound of 7 met by a fault of weight 7 (certificates/tropidist/certificates.json, record 511.9.6.a); the evidence is in `certificates/tropidist/certificates.json`
+- certified distance: `d = 7`, from tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 7, a lower bound of 7 met by a fault of weight 7 (certificates/tropidist/certificates.json, record 511.9.6.a); independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 511.9.7.a); the evidence is in `certificates/tropidist/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S† on 0`, `Z on 1`, `S† on 2`, `S† on 3`, `S on 4`, `Z on 5`, `Z on 7`, `CZ on (0,1)`, `CZ on (0,2)`, `CZ on (0,3)`, `CZ on (0,6)`, `CZ on (0,7)` and 137 more (7 single-wire, 142 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -36753,7 +36753,7 @@ SHA-256 of those columns.
 - `N = 130` (85 outputs + 45 checks)
 - distance: exactly 7, witnessed by the fault on columns [0, 1, 3, 130, 235, 261, 420]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 511.85.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `Z on 1`, `Z on 2`, `Z on 3`, `Z on 4`, `Z on 5`, `Z on 6`, `Z on 7`, `Z on 8`, `Z on 9`, `Z on 28`, `Z on 29` and 468 more (22 single-wire, 458 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -36808,7 +36808,7 @@ SHA-256 of those columns.
 - distance: exactly 8, witnessed by the fault on columns [5, 142, 188, 213, 243, 382, 416, 463]
 - the lower bound `d >= 8` is certified (exhaustive search); the sweep here proves `d >= 6`; formerly `512.39.6.a`
 - leading error coefficient: `A_8 = 50397952` accepted harmful faults of weight 8
-- certified distance: `d = 8`, from tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 8, a lower bound of 8 met by a fault of weight 8 (certificates/tropidist/certificates.json, record 512.39.6.a); the evidence is in `certificates/tropidist/certificates.json`
+- certified distance: `d = 8`, from tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 8, a lower bound of 8 met by a fault of weight 8 (certificates/tropidist/certificates.json, record 512.39.6.a); independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 512.39.8.a); the evidence is in `certificates/tropidist/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: none
 - discovery: AI search
 - regime: AI search — found by an AI search campaign; a verified witness, not a maximum
@@ -36826,7 +36826,7 @@ SHA-256 of those columns.
 - distance: exactly 8, witnessed by the fault on columns [127, 147, 200, 220, 411, 421, 498, 503]
 - the lower bound `d >= 8` is certified (exhaustive search); the sweep here proves `d >= 6`; formerly `512.84.6.a`
 - leading error coefficient: `A_8 = 50434240` accepted harmful faults of weight 8
-- certified distance: `d = 8`, from tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 8, a lower bound of 8 met by a fault of weight 8 (certificates/tropidist/certificates.json, record 512.84.6.a); the evidence is in `certificates/tropidist/certificates.json`
+- certified distance: `d = 8`, from tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 8, a lower bound of 8 met by a fault of weight 8 (certificates/tropidist/certificates.json, record 512.84.6.a); independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 512.84.8.a); the evidence is in `certificates/tropidist/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: none
 - discovery: AI search
 - regime: AI search — found by an AI search campaign; a verified witness, not a maximum
@@ -37070,7 +37070,7 @@ SHA-256 of those columns.
 - `N = 89` (46 outputs + 43 checks)
 - distance: exactly 7, witnessed by the fault on columns [0, 57, 100, 104, 153, 323, 454]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 540.46.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 35 more (47 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T³` on columns 1, 6, 10, 12, 14, 15, 19, 22, 32, 33, 37, 38 and 217 more; `T⁵` on columns 3, 7, 9, 11, 13, 17, 18, 26, 27, 30, 45, 47 and 5 more; `T†` on columns 0, 5, 16, 21, 23, 24, 35, 42, 49, 52, 54, 56 and 10 more, `T` on the rest
 - discovery: AI search
@@ -37103,7 +37103,7 @@ SHA-256 of those columns.
 - `N = 89` (45 outputs + 44 checks)
 - distance: exactly 7, witnessed by the fault on columns [0, 35, 226, 259, 317, 496, 540]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 541.45.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 34 more (46 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T³` on columns 7, 10, 19, 22, 27, 30, 38, 48, 56, 61, 66, 77 and 216 more; `T⁵` on columns 4, 11, 12, 15, 16, 17, 25, 28, 32, 35, 36, 39 and 14 more; `T†` on columns 1, 3, 8, 13, 14, 20, 21, 26, 33, 34, 37, 43 and 12 more, `T` on the rest
 - discovery: AI search
@@ -37153,7 +37153,7 @@ SHA-256 of those columns.
 - `N = 77` (32 outputs + 45 checks)
 - distance: exactly 7, witnessed by the fault on columns [0, 1, 161, 233, 293, 462, 513]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 554.32.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 21 more (33 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T³` on columns 1, 4, 7, 8, 15, 17, 21, 22, 35, 41, 43, 48 and 224 more; `T⁵` on columns 0, 3, 9, 10, 13, 19, 23, 28, 39, 47, 51, 52 and 6 more; `T†` on columns 2, 14, 18, 20, 24, 29, 30, 31, 33, 34, 36, 40 and 9 more, `T` on the rest
 - discovery: AI search
@@ -38797,7 +38797,7 @@ SHA-256 of those columns.
 - `N = 188` (126 outputs + 62 checks)
 - distance: exactly 8, witnessed by the fault on columns [0, 24, 48, 72, 96, 120, 144, 168]
 - the lower bound `d >= 8` is certified (exhaustive search); the sweep here proves `d >= 6`
-- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the research's own Zaratan sweep and tropidist at threshold 7 agree; a fault of weight 8 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 8`, from mitml, run in this repository on the stored columns: weights 1 to 7 with no harmful fault (certificates/round1/); the research's own Zaratan sweep and tropidist at threshold 7 agree; a fault of weight 8 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 768.126.8.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: none
 - discovery: pre-existing
 - regime: Vuillot-Breuckmann pin codes — a quantum pin code of Vuillot and Breuckmann (arXiv:1906.11394, Prop. 15 and Table VIII), rebuilt by the catalogue's search of 7 November 2026 from the complexes of their Fig. 10; a verified witness, not a maximum
@@ -39295,7 +39295,7 @@ SHA-256 of those columns.
 - `N = 125` (46 outputs + 79 checks)
 - distance: exactly 7, witnessed by the fault on columns [0, 11, 259, 318, 645, 659, 841]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 927.46.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 34 more (46 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -42880,9 +42880,9 @@ SHA-256 of those columns.
 - output gate: `0+1+2`
 - `N = 38` (3 outputs + 35 checks), exact minimal T-count 3, reduced degree 1
 - distance: exactly 8, witnessed by the fault on columns [16, 33, 47, 80, 94, 214, 235, 250]
-- the lower bound `d >= 8` is certified (theorem); the sweep here proves `d >= 7`
+- the lower bound `d >= 8` is certified (theorem and exhaustive search); the sweep here proves `d >= 7`
 - leading error coefficient: `A_8 = 14412` accepted harmful faults of weight 8
-- certified distance: `d = 8`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- certified distance: `d = 8`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 290.3.8.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 1`, `Z on 3`, `Z on 4`, `Z on 9`, `Z on 10`, `Z on 14`, `Z on 15`, `Z on 22`, `Z on 27`, `Z on 28`, `Z on 33`, `CZ on (0,1)` and 327 more (11 single-wire, 328 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -42965,9 +42965,9 @@ SHA-256 of those columns.
 - output gate: `0+1+2+3+4+5+6+7`
 - `N = 44` (8 outputs + 36 checks)
 - distance: exactly 7, witnessed by the fault on columns [67, 151, 228, 242, 308, 329, 363]
-- the lower bound `d >= 7` is certified (theorem); the sweep here proves `d >= 6`
+- the lower bound `d >= 7` is certified (theorem and exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 2044` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 392.8.7.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `S on 3`, `Z on 4`, `S on 5`, `Z on 6`, `S on 7`, `S† on 8`, `S† on 9`, `Z on 10`, `S† on 11` and 489 more (34 single-wire, 467 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -43001,9 +43001,9 @@ SHA-256 of those columns.
 - output gate: `0+1+2+3`
 - `N = 46` (4 outputs + 42 checks), exact minimal T-count 4, reduced degree 1
 - distance: exactly 8, witnessed by the fault on columns [6, 187, 221, 230, 242, 292, 335, 351]
-- the lower bound `d >= 8` is certified (theorem); the sweep here proves `d >= 6`
+- the lower bound `d >= 8` is certified (theorem and exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_8 = 1575` accepted harmful faults of weight 8
-- certified distance: `d = 8`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- certified distance: `d = 8`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 8 (certificates/qedist/certificates.json, record 406.4.8.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `S on 3`, `Z on 5`, `Z on 6`, `S on 8`, `S† on 9`, `S† on 10`, `S† on 11`, `Z on 12`, `S† on 13` and 545 more (34 single-wire, 523 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -43120,9 +43120,9 @@ SHA-256 of those columns.
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11`
 - `N = 48` (12 outputs + 36 checks)
 - distance: exactly 7, witnessed by the fault on columns [15, 135, 222, 256, 280, 350, 364]
-- the lower bound `d >= 7` is certified (theorem); the sweep here proves `d >= 6`
+- the lower bound `d >= 7` is certified (theorem and exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 4523` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 434.12.7.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S† on 0`, `S† on 1`, `S on 3`, `S on 4`, `Z on 5`, `S on 6`, `S† on 7`, `S on 8`, `Z on 9`, `S on 10`, `Z on 11`, `S† on 13` and 594 more (34 single-wire, 572 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -43208,9 +43208,9 @@ SHA-256 of those columns.
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15`
 - `N = 52` (16 outputs + 36 checks)
 - distance: exactly 7, witnessed by the fault on columns [92, 115, 166, 294, 366, 392, 406]
-- the lower bound `d >= 7` is certified (theorem); the sweep here proves `d >= 6`
+- the lower bound `d >= 7` is certified (theorem and exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 8976` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 476.16.7.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 1`, `S† on 2`, `Z on 3`, `Z on 5`, `S† on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S† on 11`, `Z on 13`, `Z on 14`, `S† on 15` and 685 more (40 single-wire, 657 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -43364,8 +43364,8 @@ SHA-256 of those columns.
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19`
 - `N = 56` (20 outputs + 36 checks)
 - distance: exactly 7, witnessed by the fault on columns [4, 65, 213, 334, 434, 458, 504]
-- the lower bound `d >= 7` is certified (theorem); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- the lower bound `d >= 7` is certified (theorem and exhaustive search); the sweep here proves `d >= 6`
+- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 518.20.7.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 1`, `Z on 2`, `Z on 3`, `S on 4`, `S on 5`, `Z on 6`, `S† on 9`, `Z on 10`, `S on 12`, `S† on 13`, `Z on 15`, `S on 18` and 829 more (38 single-wire, 803 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -43470,8 +43470,8 @@ SHA-256 of those columns.
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23`
 - `N = 60` (24 outputs + 36 checks)
 - distance: exactly 7, witnessed by the fault on columns [262, 305, 356, 358, 476, 490, 512]
-- the lower bound `d >= 7` is certified (theorem); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- the lower bound `d >= 7` is certified (theorem and exhaustive search); the sweep here proves `d >= 6`
+- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 560.24.7.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 2`, `S† on 3`, `S on 4`, `S on 6`, `S† on 7`, `Z on 10`, `S on 11`, `Z on 14`, `S on 15`, `Z on 16`, `S† on 17` and 915 more (40 single-wire, 887 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -43592,8 +43592,8 @@ SHA-256 of those columns.
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27`
 - `N = 64` (28 outputs + 36 checks)
 - distance: exactly 7, witnessed by the fault on columns [34, 94, 183, 216, 518, 532, 546]
-- the lower bound `d >= 7` is certified (theorem); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- the lower bound `d >= 7` is certified (theorem and exhaustive search); the sweep here proves `d >= 6`
+- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 602.28.7.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 1`, `S on 3`, `S† on 5`, `Z on 6`, `S on 7`, `Z on 9`, `Z on 10`, `Z on 11`, `Z on 13`, `S on 14`, `S on 15`, `Z on 16` and 1025 more (50 single-wire, 987 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -43732,8 +43732,8 @@ SHA-256 of those columns.
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31`
 - `N = 68` (32 outputs + 36 checks)
 - distance: exactly 7, witnessed by the fault on columns [119, 193, 402, 424, 560, 574, 593]
-- the lower bound `d >= 7` is certified (theorem); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- the lower bound `d >= 7` is certified (theorem and exhaustive search); the sweep here proves `d >= 6`
+- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 644.32.7.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S† on 1`, `S† on 2`, `Z on 3`, `S† on 5`, `S† on 6`, `Z on 7`, `S on 8`, `S on 9`, `S on 11`, `S on 12`, `S on 13`, `S on 15` and 1297 more (52 single-wire, 1257 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -43890,8 +43890,8 @@ SHA-256 of those columns.
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35`
 - `N = 72` (36 outputs + 36 checks)
 - distance: exactly 7, witnessed by the fault on columns [66, 76, 254, 458, 602, 616, 632]
-- the lower bound `d >= 7` is certified (theorem); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- the lower bound `d >= 7` is certified (theorem and exhaustive search); the sweep here proves `d >= 6`
+- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 686.36.7.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `Z on 1`, `S† on 2`, `S† on 3`, `S on 7`, `S on 8`, `S on 9`, `S on 11`, `S on 13`, `Z on 14`, `Z on 16`, `Z on 17` and 1321 more (55 single-wire, 1278 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -44067,8 +44067,8 @@ SHA-256 of those columns.
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39`
 - `N = 76` (40 outputs + 36 checks)
 - distance: exactly 7, witnessed by the fault on columns [106, 392, 445, 495, 644, 658, 682]
-- the lower bound `d >= 7` is certified (theorem); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; the evidence is in `certificates/theorems/certificates.json`
+- the lower bound `d >= 7` is certified (theorem and exhaustive search); the sweep here proves `d >= 6`
+- certified distance: `d = 7`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); a fault of that weight from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 728.40.7.a); the evidence is in `certificates/theorems/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S† on 1`, `S† on 2`, `Z on 3`, `S† on 5`, `S† on 6`, `Z on 7`, `S on 9`, `S on 10`, `Z on 11`, `S on 13`, `S on 14`, `Z on 15` and 1504 more (44 single-wire, 1472 CZ in all)
 - no choice of rotation powers avoids it: `S`/`CZ` gates are needed
 - discovery: AI search
@@ -45100,7 +45100,7 @@ SHA-256 of those columns.
 - `N = 142` (62 outputs + 80 checks)
 - distance: exactly 7, witnessed by the fault on columns [0, 4, 88, 313, 561, 589, 640]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
-- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's mitml and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 928.62.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 50 more (62 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -45119,7 +45119,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [291, 301, 345, 490, 679, 786, 888]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 2760` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 930.94.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 82 more (94 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -45138,7 +45138,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [223, 230, 412, 547, 600, 730, 835]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 2857` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 931.93.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 81 more (93 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -45157,7 +45157,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [302, 355, 395, 625, 766, 769, 898]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 2450` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 932.92.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 80 more (92 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -45176,7 +45176,7 @@ SHA-256 of those columns.
 - distance: exactly 7, witnessed by the fault on columns [14, 205, 256, 334, 488, 631, 780]
 - the lower bound `d >= 7` is certified (exhaustive search); the sweep here proves `d >= 6`
 - leading error coefficient: `A_7 = 2441` accepted harmful faults of weight 7
-- certified distance: `d = 7`, from mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; the evidence is in `certificates/round1/certificates.json`
+- certified distance: `d = 7`, from mitml, the meet-in-the-middle sweep of the catalogue's second-round distance search, run in this repository on the stored columns: weights 1 to 6 with no harmful fault (certificates/round1/); the research's own kernel sweep and tropidist agree; a fault of weight 7 from the research, re-checked; independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 7 (certificates/qedist/certificates.json, record 933.91.7.a); the evidence is in `certificates/round1/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 79 more (91 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -46472,7 +46472,7 @@ SHA-256 of those columns.
 - distance: exactly 4, witnessed by the fault on columns [0, 3, 31, 890]
 - the lower bound `d >= 4` is certified (exhaustive search); the sweep here proves `d >= 3`; formerly `1675.373.3.a`
 - leading error coefficient: `A_4 = 792819` accepted harmful faults of weight 4
-- certified distance: `d = 4`, from gamma frontier release record one_heavy_large_1675_373_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1675.373.3.a); the evidence is in `certificates/tropidist/certificates.json`
+- certified distance: `d = 4`, from gamma frontier release record one_heavy_large_1675_373_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1675.373.3.a); independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 4 (certificates/qedist/certificates.json, record 1675.373.4.a); the evidence is in `certificates/tropidist/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 361 more (373 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -46491,7 +46491,7 @@ SHA-256 of those columns.
 - distance: exactly 4, witnessed by the fault on columns [0, 52, 808, 1097]
 - the lower bound `d >= 4` is certified (exhaustive search); the sweep here proves `d >= 3`; formerly `1676.372.3.a`
 - leading error coefficient: `A_4 = 776378` accepted harmful faults of weight 4
-- certified distance: `d = 4`, from gamma frontier release record one_heavy_large_1676_372_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1676.372.3.a); the evidence is in `certificates/tropidist/certificates.json`
+- certified distance: `d = 4`, from gamma frontier release record one_heavy_large_1676_372_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1676.372.3.a); independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 4 (certificates/qedist/certificates.json, record 1676.372.4.a); the evidence is in `certificates/tropidist/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 360 more (372 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -46526,7 +46526,7 @@ SHA-256 of those columns.
 - distance: exactly 4, witnessed by the fault on columns [1, 7, 8, 863]
 - the lower bound `d >= 4` is certified (exhaustive search); the sweep here proves `d >= 3`; formerly `1683.365.3.a`
 - leading error coefficient: `A_4 = 712803` accepted harmful faults of weight 4
-- certified distance: `d = 4`, from gamma frontier release record one_heavy_large_1683_365_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1683.365.3.a); the evidence is in `certificates/tropidist/certificates.json`
+- certified distance: `d = 4`, from gamma frontier release record one_heavy_large_1683_365_4 (gamma_frontier_release/frontier.json, distance_kind exact, Z distance); independently, tropidist (B. Cheng, N. Guo and F. Pan, arXiv:2611.08247; github.com/Fanerst/tropidist at b03ec2d4) run here on 6 November 2026: d = 4, a lower bound of 4 met by a fault of weight 4 (certificates/tropidist/certificates.json, record 1683.365.3.a); independently, QEDist-RS 1.0.0 (J. Y. Lee, arXiv:2611.21709; github.com/yeon-lee/QEDist at dd6a78c) run on Zaratan on 14 December 2026: no harmful fault of weight below 4 (certificates/qedist/certificates.json, record 1683.365.4.a); the evidence is in `certificates/tropidist/certificates.json`, `certificates/qedist/certificates.json`
 - Clifford correction, every rotation a `T`: `S on 0`, `S on 1`, `S on 2`, `S on 3`, `S on 4`, `S on 5`, `S on 6`, `S on 7`, `S on 8`, `S on 9`, `S on 10`, `S on 11` and 353 more (365 single-wire, 0 CZ in all)
 - or no correction at all, with rotations run as `T†` on every rotation
 - discovery: AI search
@@ -46811,7 +46811,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79`
 - `N = 164` (80 outputs + 84 checks)
-- distance: proved `d >= 13`
+- distance: proved `13 <= d <= 29`; the upper bound is the fault on columns [4, 6, 7, 14, 15, 17, 22, 23, 24, 26, 30, 35, 37, 39, 44, 45, 46, 48, 51, 53, 55, 59, 62, 68, 72, 77, 78, 80, 653]
 - the lower bound `d >= 13` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 13`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `S on 3`, `Z on 4`, `S on 5`, `S on 7`, `Z on 8`, `S† on 9`, `Z on 10`, `S on 11`, `Z on 12`, `S† on 13` and 6869 more (102 single-wire, 6779 CZ in all)
@@ -46829,7 +46829,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75`
 - `N = 167` (76 outputs + 91 checks)
-- distance: proved `d >= 14`
+- distance: proved `14 <= d <= 32`; the upper bound is the fault on columns [3, 9, 11, 15, 21, 22, 23, 26, 27, 28, 31, 32, 42, 51, 62, 63, 64, 65, 66, 67, 70, 71, 78, 80, 81, 82, 83, 84, 85, 90, 91, 1065]
 - the lower bound `d >= 14` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 14`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `S on 3`, `Z on 4`, `S on 5`, `S on 7`, `Z on 8`, `S† on 9`, `Z on 10`, `S on 11`, `Z on 12`, `S† on 13` and 7128 more (103 single-wire, 7037 CZ in all)
@@ -46847,7 +46847,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71`
 - `N = 170` (72 outputs + 98 checks)
-- distance: proved `d >= 15`
+- distance: proved `15 <= d <= 33`; the upper bound is the fault on columns [6, 8, 9, 10, 11, 13, 15, 19, 21, 27, 32, 34, 37, 38, 47, 48, 49, 53, 56, 58, 61, 62, 68, 72, 74, 78, 81, 85, 92, 93, 96, 100, 623]
 - the lower bound `d >= 15` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 15`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `S on 3`, `Z on 4`, `S on 5`, `S on 7`, `Z on 8`, `S† on 9`, `Z on 10`, `S on 11`, `Z on 12`, `S† on 13` and 7403 more (104 single-wire, 7311 CZ in all)
@@ -46865,7 +46865,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67`
 - `N = 173` (68 outputs + 105 checks)
-- distance: proved `d >= 16`
+- distance: proved `16 <= d <= 38`; the upper bound is the fault on columns [3, 6, 8, 10, 14, 15, 16, 17, 18, 25, 27, 29, 30, 32, 33, 35, 37, 40, 42, 49, 50, 51, 55, 60, 67, 69, 73, 75, 77, 80, 81, 83, 88, 90, 96, 101, 104, 504]
 - the lower bound `d >= 16` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 16`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `S on 3`, `Z on 4`, `S on 5`, `S on 7`, `Z on 8`, `S† on 9`, `Z on 10`, `S on 11`, `Z on 12`, `S† on 13` and 7684 more (105 single-wire, 7591 CZ in all)
@@ -46919,7 +46919,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63`
 - `N = 176` (64 outputs + 112 checks)
-- distance: proved `d >= 17`
+- distance: proved `17 <= d <= 39`; the upper bound is the fault on columns [1, 2, 3, 6, 8, 10, 20, 22, 24, 25, 30, 32, 34, 39, 47, 48, 49, 53, 58, 59, 60, 62, 63, 65, 71, 74, 76, 78, 81, 82, 85, 88, 94, 96, 100, 102, 107, 116, 1888]
 - the lower bound `d >= 17` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 17`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `S on 3`, `Z on 4`, `S on 5`, `S on 7`, `Z on 8`, `S† on 9`, `Z on 10`, `S on 11`, `Z on 12`, `S† on 13` and 7972 more (106 single-wire, 7878 CZ in all)
@@ -46955,7 +46955,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59`
 - `N = 179` (60 outputs + 119 checks)
-- distance: proved `d >= 18`
+- distance: proved `18 <= d <= 43`; the upper bound is the fault on columns [0, 4, 5, 6, 7, 10, 11, 14, 18, 22, 24, 32, 33, 37, 40, 41, 46, 51, 53, 60, 61, 62, 65, 68, 70, 71, 73, 75, 80, 81, 82, 84, 85, 89, 93, 100, 105, 107, 108, 112, 116, 119, 174]
 - the lower bound `d >= 18` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 18`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `S on 3`, `Z on 4`, `S on 5`, `S on 7`, `Z on 8`, `S† on 9`, `Z on 10`, `S on 11`, `Z on 12`, `S† on 13` and 8269 more (108 single-wire, 8173 CZ in all)
@@ -47054,7 +47054,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55`
 - `N = 182` (56 outputs + 126 checks)
-- distance: proved `d >= 19`
+- distance: proved `19 <= d <= 48`; the upper bound is the fault on columns [2, 3, 5, 8, 9, 11, 13, 15, 20, 21, 25, 33, 37, 39, 40, 42, 43, 45, 47, 50, 55, 60, 66, 68, 70, 71, 73, 78, 79, 80, 81, 85, 86, 87, 89, 90, 92, 96, 99, 100, 104, 110, 114, 115, 117, 118, 120, 409]
 - the lower bound `d >= 19` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 19`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `S on 3`, `Z on 4`, `S on 5`, `S on 7`, `Z on 8`, `S† on 9`, `Z on 10`, `S on 11`, `Z on 12`, `S† on 13` and 8569 more (110 single-wire, 8471 CZ in all)
@@ -47104,7 +47104,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51`
 - `N = 185` (52 outputs + 133 checks)
-- distance: proved `d >= 20`
+- distance: proved `20 <= d <= 49`; the upper bound is the fault on columns [7, 9, 10, 18, 21, 26, 27, 28, 29, 30, 31, 35, 37, 41, 42, 44, 49, 53, 58, 61, 63, 69, 72, 73, 77, 79, 81, 83, 86, 88, 89, 90, 92, 99, 102, 103, 104, 105, 106, 107, 111, 117, 119, 120, 125, 126, 129, 135, 1640]
 - the lower bound `d >= 20` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 20`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `S on 3`, `Z on 4`, `S on 5`, `S on 7`, `Z on 8`, `S† on 9`, `Z on 10`, `S on 11`, `Z on 12`, `S† on 13` and 8821 more (109 single-wire, 8724 CZ in all)
@@ -48786,7 +48786,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194+195+196+197+198+199+200+201+202+203+204+205+206+207+208+209+210+211+212+213+214+215+216+217+218+219+220+221+222+223+224+225+226+227+228+229+230+231+232+233+234+235+236+237+238+239+240+241+242+243+244`
 - `N = 365` (245 outputs + 120 checks)
-- distance: proved `d >= 16`
+- distance: proved `16 <= d <= 41`; the upper bound is the fault on columns [1, 3, 8, 12, 15, 18, 20, 24, 26, 27, 29, 31, 35, 37, 39, 40, 42, 43, 54, 56, 57, 58, 59, 61, 63, 68, 77, 81, 85, 88, 89, 91, 93, 94, 97, 98, 109, 117, 118, 120, 2520]
 - the lower bound `d >= 16` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 16`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 33153 more (217 single-wire, 32948 CZ in all)
@@ -48804,7 +48804,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194+195+196+197+198+199+200+201+202+203+204+205+206+207+208+209+210+211+212+213+214+215+216+217+218+219+220+221+222+223+224+225+226+227+228+229+230+231+232+233+234+235+236+237+238+239`
 - `N = 368` (240 outputs + 128 checks)
-- distance: proved `d >= 17`
+- distance: proved `17 <= d <= 46`; the upper bound is the fault on columns [4, 8, 10, 17, 23, 26, 27, 28, 30, 31, 34, 37, 38, 39, 40, 42, 45, 54, 58, 63, 64, 68, 73, 76, 77, 80, 82, 89, 91, 92, 93, 95, 97, 99, 100, 101, 103, 104, 109, 110, 115, 118, 119, 121, 126, 184]
 - the lower bound `d >= 17` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 17`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 33678 more (220 single-wire, 33470 CZ in all)
@@ -48856,7 +48856,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194+195+196+197+198+199+200+201+202+203+204+205+206+207+208+209+210+211+212+213+214+215+216+217+218+219+220+221+222+223+224+225+226+227+228+229+230+231+232+233+234`
 - `N = 371` (235 outputs + 136 checks)
-- distance: proved `d >= 18`
+- distance: proved `18 <= d <= 48`; the upper bound is the fault on columns [2, 7, 10, 11, 12, 14, 15, 19, 20, 21, 24, 27, 32, 36, 38, 42, 46, 48, 49, 52, 53, 54, 55, 64, 66, 68, 70, 72, 78, 83, 84, 90, 93, 94, 102, 105, 108, 112, 114, 116, 117, 121, 122, 124, 130, 131, 134, 1509]
 - the lower bound `d >= 18` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 18`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 34218 more (218 single-wire, 34012 CZ in all)
@@ -48907,7 +48907,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194+195+196+197+198+199+200+201+202+203+204+205+206+207+208+209+210+211+212+213+214+215+216+217+218+219+220+221+222+223+224+225+226+227+228+229`
 - `N = 374` (230 outputs + 144 checks)
-- distance: proved `d >= 19`
+- distance: proved `19 <= d <= 51`; the upper bound is the fault on columns [0, 1, 2, 3, 4, 7, 8, 11, 16, 17, 24, 26, 35, 37, 41, 43, 46, 47, 52, 61, 62, 64, 67, 68, 70, 71, 74, 75, 80, 82, 86, 87, 89, 94, 95, 96, 97, 100, 104, 105, 107, 110, 114, 126, 130, 131, 135, 137, 138, 139, 3591]
 - the lower bound `d >= 19` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 19`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 34769 more (216 single-wire, 34565 CZ in all)
@@ -48925,7 +48925,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194+195+196+197+198+199+200+201+202+203+204+205+206+207+208+209+210+211+212+213+214+215+216+217+218+219+220+221+222+223+224`
 - `N = 377` (225 outputs + 152 checks)
-- distance: proved `d >= 20`
+- distance: proved `20 <= d <= 54`; the upper bound is the fault on columns [2, 6, 8, 11, 15, 19, 21, 22, 24, 31, 32, 40, 42, 44, 47, 48, 52, 56, 57, 59, 62, 67, 77, 78, 81, 85, 87, 88, 89, 92, 94, 95, 99, 101, 103, 106, 107, 112, 113, 114, 116, 117, 124, 129, 132, 133, 136, 140, 141, 143, 146, 148, 151, 3374]
 - the lower bound `d >= 20` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 20`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 35344 more (216 single-wire, 35140 CZ in all)
@@ -48943,7 +48943,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194+195+196+197+198+199+200+201+202+203+204+205+206+207+208+209+210+211+212+213+214+215+216+217+218+219`
 - `N = 380` (220 outputs + 160 checks)
-- distance: proved `d >= 21`
+- distance: proved `21 <= d <= 58`; the upper bound is the fault on columns [6, 9, 10, 14, 16, 17, 18, 21, 24, 26, 29, 35, 36, 42, 43, 45, 48, 51, 52, 58, 60, 61, 65, 69, 70, 71, 73, 79, 85, 86, 90, 92, 93, 99, 100, 101, 105, 108, 110, 112, 117, 122, 123, 124, 125, 126, 133, 134, 135, 139, 146, 148, 150, 151, 155, 156, 158, 2391]
 - the lower bound `d >= 21` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 21`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 35930 more (216 single-wire, 35726 CZ in all)
@@ -48961,7 +48961,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194+195+196+197+198+199+200+201+202+203+204+205+206+207+208+209+210+211+212+213+214`
 - `N = 383` (215 outputs + 168 checks)
-- distance: proved `d >= 22`
+- distance: proved `22 <= d <= 64`; the upper bound is the fault on columns [1, 4, 6, 8, 13, 14, 15, 22, 24, 25, 26, 28, 29, 33, 34, 36, 38, 45, 49, 53, 59, 62, 63, 66, 69, 70, 72, 73, 78, 81, 84, 85, 86, 87, 91, 93, 99, 101, 107, 108, 109, 110, 111, 112, 113, 116, 117, 119, 123, 128, 129, 133, 137, 140, 142, 147, 149, 152, 154, 162, 163, 165, 166, 1226]
 - the lower bound `d >= 22` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 22`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 36518 more (219 single-wire, 36311 CZ in all)
@@ -48979,7 +48979,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194+195+196+197+198+199+200+201+202+203+204+205+206+207+208+209`
 - `N = 386` (210 outputs + 176 checks)
-- distance: proved `d >= 23`
+- distance: proved `23 <= d <= 66`; the upper bound is the fault on columns [0, 2, 5, 6, 7, 9, 23, 24, 26, 28, 29, 30, 32, 34, 39, 40, 42, 44, 45, 48, 52, 55, 59, 62, 65, 71, 72, 76, 77, 78, 79, 80, 83, 93, 103, 111, 115, 116, 117, 118, 121, 123, 125, 128, 130, 131, 133, 137, 141, 142, 147, 153, 154, 155, 157, 159, 162, 163, 164, 166, 167, 169, 172, 173, 175, 1208]
 - the lower bound `d >= 23` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 23`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 37101 more (222 single-wire, 36891 CZ in all)
@@ -48997,7 +48997,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194+195+196+197+198+199+200+201+202+203+204`
 - `N = 389` (205 outputs + 184 checks)
-- distance: proved `d >= 24`
+- distance: proved `24 <= d <= 66`; the upper bound is the fault on columns [1, 8, 10, 17, 19, 21, 25, 29, 32, 35, 36, 39, 40, 45, 47, 56, 58, 64, 69, 72, 75, 78, 87, 91, 92, 93, 94, 96, 100, 101, 102, 103, 104, 105, 108, 110, 112, 115, 121, 122, 123, 124, 131, 134, 142, 143, 145, 147, 151, 153, 154, 155, 156, 158, 161, 163, 166, 168, 169, 170, 171, 172, 177, 178, 180, 2774]
 - the lower bound `d >= 24` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 24`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 37691 more (220 single-wire, 37483 CZ in all)
@@ -49015,7 +49015,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194+195+196+197+198+199`
 - `N = 392` (200 outputs + 192 checks)
-- distance: proved `d >= 25`
+- distance: proved `25 <= d <= 72`; the upper bound is the fault on columns [4, 6, 9, 10, 14, 17, 19, 24, 27, 29, 34, 38, 39, 40, 41, 42, 43, 44, 45, 46, 54, 58, 59, 65, 71, 72, 73, 78, 79, 84, 89, 90, 91, 93, 98, 99, 102, 103, 104, 111, 116, 117, 118, 120, 121, 129, 130, 133, 135, 139, 143, 147, 148, 150, 151, 153, 158, 159, 160, 168, 169, 171, 172, 173, 174, 175, 177, 179, 183, 188, 193, 2924]
 - the lower bound `d >= 25` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 25`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 38282 more (218 single-wire, 38076 CZ in all)
@@ -49033,7 +49033,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189+190+191+192+193+194`
 - `N = 395` (195 outputs + 200 checks)
-- distance: proved `d >= 26`
+- distance: proved `26 <= d <= 71`; the upper bound is the fault on columns [3, 13, 16, 19, 20, 21, 23, 28, 29, 30, 31, 33, 34, 37, 38, 42, 44, 48, 54, 55, 64, 67, 69, 74, 75, 80, 82, 84, 87, 89, 93, 94, 95, 96, 97, 99, 102, 103, 104, 105, 113, 120, 124, 133, 135, 137, 138, 147, 148, 149, 152, 153, 156, 157, 163, 164, 165, 169, 170, 173, 175, 180, 183, 184, 193, 194, 196, 197, 200, 201, 4133]
 - the lower bound `d >= 26` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 26`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 38880 more (221 single-wire, 38671 CZ in all)
@@ -49085,7 +49085,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184+185+186+187+188+189`
 - `N = 398` (190 outputs + 208 checks)
-- distance: proved `d >= 27`
+- distance: proved `27 <= d <= 78`; the upper bound is the fault on columns [3, 7, 8, 9, 10, 11, 12, 13, 24, 27, 32, 33, 34, 35, 37, 41, 42, 44, 50, 51, 53, 55, 57, 65, 68, 69, 70, 78, 79, 82, 83, 88, 92, 94, 95, 96, 97, 107, 108, 111, 112, 118, 119, 120, 123, 124, 127, 128, 131, 132, 133, 134, 138, 140, 141, 145, 147, 152, 154, 158, 159, 160, 162, 164, 169, 172, 175, 177, 178, 182, 184, 192, 194, 199, 205, 206, 207, 1355]
 - the lower bound `d >= 27` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 27`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 39488 more (224 single-wire, 39276 CZ in all)
@@ -49103,7 +49103,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179+180+181+182+183+184`
 - `N = 401` (185 outputs + 216 checks)
-- distance: proved `d >= 28`
+- distance: proved `28 <= d <= 80`; the upper bound is the fault on columns [0, 3, 5, 9, 10, 11, 14, 16, 17, 18, 24, 25, 29, 30, 33, 35, 49, 50, 51, 53, 55, 59, 60, 61, 63, 64, 70, 72, 73, 74, 76, 77, 79, 80, 83, 86, 90, 95, 96, 97, 100, 104, 107, 111, 123, 125, 127, 130, 132, 133, 134, 135, 138, 139, 149, 151, 154, 158, 161, 162, 163, 164, 165, 169, 170, 175, 176, 181, 187, 188, 192, 196, 197, 198, 212, 214, 216, 217, 221, 2868]
 - the lower bound `d >= 28` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 28`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 40052 more (224 single-wire, 39840 CZ in all)
@@ -49138,7 +49138,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174+175+176+177+178+179`
 - `N = 404` (180 outputs + 224 checks)
-- distance: proved `d >= 29`
+- distance: proved `29 <= d <= 80`; the upper bound is the fault on columns [0, 3, 5, 9, 10, 11, 14, 16, 17, 18, 24, 25, 29, 30, 33, 35, 49, 50, 51, 53, 55, 59, 60, 61, 63, 64, 70, 72, 73, 74, 76, 77, 79, 80, 83, 86, 90, 95, 96, 97, 100, 104, 107, 111, 123, 125, 127, 130, 132, 133, 134, 135, 138, 139, 149, 151, 154, 158, 161, 162, 163, 164, 165, 169, 170, 175, 176, 181, 187, 188, 192, 196, 197, 198, 212, 214, 216, 217, 221, 2868]
 - the lower bound `d >= 29` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 29`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 40627 more (224 single-wire, 40415 CZ in all)
@@ -49220,7 +49220,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169+170+171+172+173+174`
 - `N = 407` (175 outputs + 232 checks)
-- distance: proved `d >= 30`
+- distance: proved `30 <= d <= 93`; the upper bound is the fault on columns [4, 6, 9, 10, 14, 15, 19, 21, 23, 28, 29, 30, 31, 32, 34, 35, 36, 38, 39, 41, 42, 43, 44, 45, 49, 58, 59, 61, 66, 68, 69, 70, 71, 72, 75, 76, 77, 81, 84, 87, 90, 92, 94, 95, 100, 102, 103, 107, 108, 110, 111, 113, 116, 117, 119, 120, 125, 127, 129, 131, 132, 133, 139, 146, 147, 149, 153, 155, 164, 166, 169, 176, 177, 181, 186, 188, 196, 197, 200, 207, 208, 212, 214, 215, 216, 220, 222, 223, 226, 231, 232, 233, 3805]
 - the lower bound `d >= 30` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 30`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 41285 more (224 single-wire, 41073 CZ in all)
@@ -49302,7 +49302,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164+165+166+167+168+169`
 - `N = 410` (170 outputs + 240 checks)
-- distance: proved `d >= 31`
+- distance: proved `31 <= d <= 91`; the upper bound is the fault on columns [0, 3, 4, 5, 7, 9, 10, 14, 19, 22, 28, 31, 34, 37, 39, 41, 42, 44, 48, 49, 50, 56, 57, 58, 63, 64, 66, 67, 69, 72, 74, 75, 76, 80, 81, 82, 83, 85, 94, 96, 99, 100, 105, 106, 107, 108, 112, 113, 114, 118, 119, 122, 136, 139, 141, 142, 150, 151, 152, 154, 156, 157, 160, 162, 171, 172, 173, 174, 175, 178, 179, 181, 182, 183, 195, 196, 198, 199, 200, 202, 208, 214, 215, 216, 218, 223, 224, 229, 230, 236, 3370]
 - the lower bound `d >= 31` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 31`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 41939 more (224 single-wire, 41727 CZ in all)
@@ -49337,7 +49337,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159+160+161+162+163+164`
 - `N = 413` (165 outputs + 248 checks)
-- distance: proved `d >= 32`
+- distance: proved `32 <= d <= 100`; the upper bound is the fault on columns [4, 5, 6, 7, 8, 13, 14, 15, 17, 23, 24, 26, 29, 30, 31, 32, 33, 36, 45, 46, 50, 59, 61, 63, 64, 72, 74, 79, 80, 84, 87, 88, 93, 101, 102, 103, 110, 112, 114, 117, 119, 122, 125, 130, 131, 134, 146, 147, 150, 151, 153, 154, 155, 158, 160, 166, 167, 169, 170, 172, 173, 174, 175, 176, 180, 183, 186, 188, 189, 191, 195, 196, 197, 198, 199, 201, 205, 208, 211, 215, 216, 217, 218, 219, 220, 221, 223, 224, 225, 229, 232, 233, 234, 235, 241, 243, 244, 245, 248, 1274]
 - the lower bound `d >= 32` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 32`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 42582 more (226 single-wire, 42368 CZ in all)
@@ -49355,7 +49355,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154+155+156+157+158+159`
 - `N = 416` (160 outputs + 256 checks)
-- distance: proved `d >= 33`
+- distance: proved `33 <= d <= 102`; the upper bound is the fault on columns [0, 2, 6, 7, 8, 13, 14, 19, 20, 23, 28, 29, 31, 32, 33, 34, 35, 41, 42, 52, 54, 58, 60, 62, 63, 65, 67, 72, 74, 79, 80, 82, 83, 86, 88, 90, 91, 93, 96, 98, 99, 104, 107, 113, 115, 118, 119, 123, 124, 127, 130, 131, 132, 134, 135, 136, 142, 143, 145, 147, 152, 158, 159, 160, 161, 164, 166, 167, 168, 169, 172, 174, 176, 179, 180, 182, 184, 185, 191, 192, 193, 203, 204, 206, 209, 212, 214, 216, 221, 229, 230, 234, 237, 238, 243, 246, 247, 251, 252, 256, 260, 2152]
 - the lower bound `d >= 33` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 33`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 43211 more (228 single-wire, 42995 CZ in all)
@@ -49373,7 +49373,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149+150+151+152+153+154`
 - `N = 419` (155 outputs + 264 checks)
-- distance: proved `d >= 34`
+- distance: proved `34 <= d <= 104`; the upper bound is the fault on columns [1, 10, 12, 16, 17, 19, 21, 23, 28, 30, 35, 38, 41, 48, 50, 55, 63, 64, 66, 67, 68, 69, 71, 73, 77, 78, 80, 82, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 98, 100, 101, 102, 106, 108, 113, 114, 119, 121, 125, 128, 129, 132, 139, 141, 142, 143, 145, 146, 147, 148, 151, 161, 164, 166, 167, 172, 175, 176, 177, 178, 179, 180, 181, 183, 191, 193, 195, 196, 197, 200, 205, 206, 208, 209, 211, 212, 225, 230, 232, 233, 235, 236, 243, 245, 247, 251, 258, 259, 260, 263, 264, 2033]
 - the lower bound `d >= 34` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 34`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 43792 more (225 single-wire, 43579 CZ in all)
@@ -49408,7 +49408,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144+145+146+147+148+149`
 - `N = 422` (150 outputs + 272 checks)
-- distance: proved `d >= 35`
+- distance: proved `35 <= d <= 106`; the upper bound is the fault on columns [2, 3, 6, 12, 15, 16, 20, 22, 24, 32, 33, 35, 38, 41, 43, 44, 47, 48, 52, 53, 56, 57, 59, 69, 72, 73, 76, 77, 80, 84, 85, 88, 90, 94, 95, 96, 99, 102, 106, 108, 110, 112, 122, 123, 126, 128, 130, 133, 134, 137, 139, 145, 148, 153, 155, 158, 161, 162, 163, 169, 170, 172, 174, 180, 181, 182, 184, 186, 187, 192, 193, 197, 200, 201, 203, 204, 206, 207, 212, 213, 216, 221, 225, 226, 228, 229, 231, 232, 240, 241, 242, 243, 245, 246, 247, 248, 249, 254, 259, 261, 263, 266, 267, 269, 271, 2386]
 - the lower bound `d >= 35` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 35`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 44395 more (222 single-wire, 44185 CZ in all)
@@ -49426,7 +49426,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139+140+141+142+143+144`
 - `N = 425` (145 outputs + 280 checks)
-- distance: proved `d >= 36`
+- distance: proved `36 <= d <= 109`; the upper bound is the fault on columns [1, 3, 4, 8, 14, 18, 20, 23, 25, 32, 35, 36, 40, 41, 43, 50, 53, 55, 57, 62, 63, 65, 66, 68, 70, 71, 73, 74, 77, 78, 80, 81, 82, 83, 86, 95, 96, 98, 100, 101, 102, 103, 106, 108, 109, 115, 116, 118, 119, 123, 124, 127, 128, 132, 133, 145, 153, 154, 155, 158, 160, 161, 164, 167, 168, 169, 170, 179, 180, 181, 185, 189, 192, 193, 194, 195, 203, 207, 210, 212, 214, 216, 217, 220, 224, 226, 227, 229, 234, 237, 238, 239, 242, 244, 245, 248, 250, 251, 252, 256, 258, 261, 263, 266, 267, 272, 273, 278, 298]
 - the lower bound `d >= 36` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 36`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 45051 more (223 single-wire, 44840 CZ in all)
@@ -49461,7 +49461,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134+135+136+137+138+139`
 - `N = 428` (140 outputs + 288 checks)
-- distance: proved `d >= 37`
+- distance: proved `37 <= d <= 116`; the upper bound is the fault on columns [2, 5, 8, 10, 14, 16, 20, 21, 23, 27, 28, 32, 35, 39, 41, 50, 51, 53, 55, 60, 61, 62, 65, 66, 68, 71, 73, 74, 75, 76, 77, 79, 81, 82, 87, 89, 92, 93, 94, 95, 99, 100, 103, 107, 108, 110, 111, 113, 115, 118, 120, 123, 133, 135, 141, 142, 145, 147, 151, 154, 155, 156, 158, 161, 168, 169, 171, 172, 175, 176, 179, 181, 182, 183, 184, 191, 194, 196, 199, 206, 208, 214, 215, 216, 221, 223, 225, 228, 229, 230, 234, 239, 240, 242, 247, 248, 251, 252, 253, 255, 260, 262, 263, 264, 265, 266, 268, 273, 275, 276, 280, 284, 287, 288, 289, 423]
 - the lower bound `d >= 37` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 37`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 45701 more (224 single-wire, 45489 CZ in all)
@@ -49479,7 +49479,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129+130+131+132+133+134`
 - `N = 431` (135 outputs + 296 checks)
-- distance: proved `d >= 38`
+- distance: proved `38 <= d <= 119`; the upper bound is the fault on columns [2, 6, 9, 10, 16, 17, 18, 19, 23, 24, 25, 27, 29, 30, 36, 37, 40, 43, 44, 46, 47, 49, 50, 51, 53, 56, 57, 58, 64, 76, 78, 79, 81, 82, 83, 88, 89, 94, 95, 96, 101, 102, 103, 104, 106, 108, 109, 110, 112, 115, 117, 120, 124, 128, 133, 135, 136, 139, 148, 152, 167, 168, 171, 172, 173, 175, 176, 179, 184, 185, 188, 189, 191, 199, 203, 207, 212, 214, 215, 217, 218, 219, 220, 222, 226, 227, 230, 232, 234, 236, 238, 239, 240, 244, 246, 249, 254, 255, 257, 258, 262, 264, 265, 266, 268, 271, 273, 275, 278, 281, 284, 287, 288, 292, 293, 294, 295, 297, 3678]
 - the lower bound `d >= 38` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 38`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 46434 more (224 single-wire, 46222 CZ in all)
@@ -49497,7 +49497,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124+125+126+127+128+129`
 - `N = 434` (130 outputs + 304 checks)
-- distance: proved `d >= 39`
+- distance: proved `39 <= d <= 122`; the upper bound is the fault on columns [0, 4, 7, 9, 17, 18, 24, 25, 26, 27, 31, 32, 38, 40, 41, 43, 45, 50, 57, 60, 63, 65, 69, 71, 74, 75, 78, 79, 81, 82, 83, 84, 85, 91, 92, 94, 97, 99, 105, 108, 109, 111, 112, 113, 116, 117, 120, 125, 129, 135, 137, 138, 146, 147, 149, 150, 154, 155, 157, 158, 169, 170, 172, 173, 176, 177, 178, 181, 182, 184, 185, 189, 194, 196, 197, 207, 209, 210, 215, 224, 225, 228, 229, 230, 231, 239, 240, 241, 244, 245, 247, 248, 252, 256, 258, 261, 262, 263, 265, 266, 267, 268, 269, 271, 273, 274, 275, 276, 277, 278, 280, 281, 282, 286, 288, 291, 292, 297, 298, 299, 302, 935]
 - the lower bound `d >= 39` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 39`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 47178 more (224 single-wire, 46966 CZ in all)
@@ -49515,7 +49515,7 @@ SHA-256 of those columns.
 
 - output gate: `0+1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120+121+122+123+124`
 - `N = 437` (125 outputs + 312 checks)
-- distance: proved `d >= 40`
+- distance: proved `40 <= d <= 124`; the upper bound is the fault on columns [1, 2, 3, 6, 12, 14, 15, 18, 22, 24, 27, 31, 35, 39, 41, 42, 45, 48, 49, 51, 52, 53, 57, 61, 63, 64, 65, 68, 74, 75, 77, 80, 83, 85, 87, 88, 90, 91, 96, 98, 100, 101, 102, 104, 108, 110, 116, 117, 120, 121, 123, 125, 126, 127, 130, 131, 133, 135, 138, 140, 142, 145, 146, 147, 150, 151, 155, 171, 172, 176, 178, 179, 181, 182, 183, 184, 185, 187, 188, 192, 193, 201, 202, 204, 205, 206, 207, 219, 220, 221, 223, 226, 230, 232, 234, 236, 238, 242, 245, 246, 247, 254, 259, 261, 263, 265, 266, 268, 274, 277, 281, 284, 288, 292, 298, 299, 301, 302, 305, 308, 309, 311, 314, 4588]
 - the lower bound `d >= 40` is certified (theorem); the sweep here proves `d >= 3`
 - certified distance: `d >= 40`, from San-José's theorem (arXiv:2609.08203) d >= delta - P, its hypotheses checked from the columns (certificates/theorems/); the evidence is in `certificates/theorems/certificates.json`
 - Clifford correction, every rotation a `T`: `Z on 0`, `S on 1`, `Z on 2`, `Z on 4`, `Z on 5`, `S on 6`, `Z on 7`, `Z on 9`, `Z on 10`, `S on 11`, `Z on 13`, `Z on 15` and 47805 more (223 single-wire, 47594 CZ in all)
