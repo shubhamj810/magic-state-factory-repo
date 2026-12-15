@@ -1,0 +1,26 @@
+{
+ "[[974,50,9]]": {
+  "support_columns_0based": [
+   149,
+   179,
+   337,
+   385,
+   503,
+   536,
+   675,
+   707,
+   766
+  ],
+  "weight": 9,
+  "logical_rows_flipped": [
+   0,
+   1,
+   2,
+   3,
+   37,
+   42,
+   47
+  ],
+  "origin": "affine 4-flat of F_2^10 containing 7 punctures; its other 9 points"
+ }
+}
