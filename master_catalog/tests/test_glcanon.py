@@ -386,9 +386,10 @@ class DecisionAgreesWithTheLiteralDefinition(unittest.TestCase):
                              GC.evaluate(TR, basis[i], basis[j], basis[l]))
 
     def test_a_wide_gate_with_no_canonical_frame_is_decided(self):
-        """The six catalogue rows whose k! minimisation was never proved must
-        still be recognised in another labelling: `skcanon.sk_isomorphism`
-        supplies the permutation, since they have no canonical form to compare.
+        """The catalogue rows whose k! minimisation was never proved (254 of
+        them on 14 December 2026) must still be recognised in another
+        labelling: `skcanon.sk_isomorphism` supplies the permutation, since
+        they have no canonical form to compare.
         """
         import json
         from pathlib import Path
@@ -407,9 +408,10 @@ class DecisionAgreesWithTheLiteralDefinition(unittest.TestCase):
             started = time.time()
             self.assertIs(GC.gl_isomorphic(k, gate, moved), True,
                           f"[[{row['n']},{k}]] in another labelling")
-            # The slowest row takes about 31 s on Zaratan's EPYC 7763 nodes, so
-            # 30 s was too tight. The bound catches a runaway search.
-            self.assertLess(time.time() - started, 60.0)
+            # The slowest row, 340.101.4.a, takes 79 s of CPU time on Zaratan's
+            # EPYC 7763 nodes (14 December 2026). The bound catches a runaway
+            # search, not a slow machine.
+            self.assertLess(time.time() - started, 240.0)
 
     def test_above_the_label_cap_an_unsettled_pair_is_none_at_once(self):
         """No 2^k enumeration: a CNOT-frame copy of a wide gate is not proved
